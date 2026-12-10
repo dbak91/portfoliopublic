@@ -1,0 +1,12 @@
+.vs/
+**/.vs/
+**/bin/
+**/obj/
+*.sln.bak
+.aider*
+.site/
+**/local.settings.json
+**/node_modules/
+/function-package.zip
+
+.site-host-check/

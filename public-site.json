@@ -1,0 +1,44 @@
+{
+  "files": [
+    "index.html",
+    "new-design.html",
+    "services.html",
+    "cv.html",
+    "personal.html",
+    "ai-playground.html",
+    "blog.html",
+    "logo.png",
+    "logo-header.png",
+    "titanlogo.jpg",
+    "CNAME",
+    "robots.txt",
+    "404.html",
+    "8c248c0fd9c9b8963f52f18f8ccd8fbf.txt",
+    "privacy.html",
+    "tradepulseeta-privacy.html",
+    "cookies.html",
+    "terms.html",
+    "accessibility.html",
+    "staticwebapp.config.json"
+  ],
+  "directories": [
+    "assets",
+    "images",
+    "projects",
+    "prototypes",
+    "a-star-cleaning",
+    "myspace"
+  ],
+  "extensions": [
+    ".css",
+    ".html",
+    ".jpg",
+    ".js",
+    ".json",
+    ".mp4",
+    ".png",
+    ".svg",
+    ".wav",
+    ".webp"
+  ]
+}

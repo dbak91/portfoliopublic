@@ -1,0 +1,18 @@
+{
+  "name": "dbak91-ai-playground-api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/functions/*.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@azure/communication-email": "^1.1.0",
+    "@azure/data-tables": "^13.3.2",
+    "@azure/functions": "^4.7.2",
+    "@azure/identity": "4.12.0"
+  },
+  "overrides": {
+    "uuid": "11.1.1"
+  }
+}

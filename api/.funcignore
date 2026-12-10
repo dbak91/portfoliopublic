@@ -1,0 +1,4 @@
+.git*
+local.settings.json
+node_modules
+README.md

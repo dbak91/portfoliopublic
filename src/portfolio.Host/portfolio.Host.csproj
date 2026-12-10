@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+	<TargetFramework>net10.0</TargetFramework>
+	<Nullable>enable</Nullable>
+	<ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+	<Content Include="..\..\public-site.json" Link="public-site.json" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\privacy.html;..\..\cookies.html;..\..\terms.html;..\..\accessibility.html;..\..\staticwebapp.config.json;..\..\index.html;..\..\services.html;..\..\cv.html;..\..\personal.html;..\..\ai-playground.html;..\..\logo.png;..\..\logo-header.png;..\..\titanlogo.jpg;..\..\Screenshot_20261016-114913.png;..\..\Screenshot_20261016-115152.png;..\..\Screenshot_20261022-221052.png;..\..\CNAME;..\..\robots.txt;..\..\404.html"
+		Link="site\%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\assets\**\*.css;..\..\assets\**\*.js"
+		Link="site\assets\%(RecursiveDir)%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\images\**\*.jpg;..\..\images\**\*.png;..\..\images\**\*.svg;..\..\images\**\*.webp"
+		Link="site\images\%(RecursiveDir)%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\projects\**\*.html"
+		Link="site\projects\%(RecursiveDir)%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\projects\soundboard-lite\**\*.wav;..\..\projects\soundboard-lite\**\*.webp;..\..\projects\soundboard-lite\**\*.svg;..\..\projects\soundboard-lite\**\*.json"
+		Link="site\projects\soundboard-lite\%(RecursiveDir)%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\prototypes\**\*.html;..\..\prototypes\**\*.css;..\..\prototypes\**\*.js;..\..\prototypes\**\*.jpg;..\..\prototypes\**\*.png;..\..\prototypes\**\*.svg"
+		Link="site\prototypes\%(RecursiveDir)%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\a-star-cleaning\**\*.html;..\..\a-star-cleaning\**\*.css;..\..\a-star-cleaning\**\*.js;..\..\a-star-cleaning\**\*.jpg;..\..\a-star-cleaning\**\*.png;..\..\a-star-cleaning\**\*.svg"
+		Link="site\a-star-cleaning\%(RecursiveDir)%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+	<Content Include="..\..\myspace\**\*.html;..\..\myspace\**\*.css;..\..\myspace\**\*.js;..\..\myspace\**\*.jpg;..\..\myspace\**\*.png"
+		Link="site\myspace\%(RecursiveDir)%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

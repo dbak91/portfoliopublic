@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VolumeRestore: Restore Android Volume in Your Car | Dbak91</title>
+<meta name="description" content="VolumeRestore is a free Android app that puts your media volume back when Android lowers it because a car stereo or speaker is treated as headphones.">
+<link rel="canonical" href="https://dbak91.co.uk/projects/volumerestore.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Dbak91">
+<meta property="og:title" content="VolumeRestore: Restore Android Volume in Your Car | Dbak91">
+<meta property="og:description" content="VolumeRestore is a free Android app that puts your media volume back when Android lowers it because a car stereo or speaker is treated as headphones.">
+<meta property="og:url" content="https://dbak91.co.uk/projects/volumerestore.html">
+<meta property="og:image" content="https://dbak91.co.uk/images/social/projects-volumerestore.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="VolumeRestore settings screen on Android">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="VolumeRestore: Restore Android Volume in Your Car | Dbak91">
+<meta name="twitter:description" content="VolumeRestore is a free Android app that puts your media volume back when Android lowers it because a car stereo or speaker is treated as headphones.">
+<meta name="twitter:image" content="https://dbak91.co.uk/images/social/projects-volumerestore.jpg">
+<meta name="twitter:image:alt" content="VolumeRestore settings screen on Android">
+<link rel="stylesheet" href="../assets/privacy.css">
+<script src="../assets/privacy-controls.js?v=dark-default-20261026"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dbak91.co.uk/projects/volumerestore.html#app",
+      "name": "VolumeRestore",
+      "description": "VolumeRestore is a free Android app that puts your media volume back when Android lowers it because a car stereo or speaker is treated as headphones.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "url": "https://dbak91.co.uk/projects/volumerestore.html",
+      "downloadUrl": "https://github.com/dbak91/VolumeRestore/releases/latest",
+      "codeRepository": "https://github.com/dbak91/VolumeRestore",
+      "screenshot": "https://dbak91.co.uk/images/volumerestore.png",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      },
+      "author": {
+        "@id": "https://dbak91.co.uk/#developer"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dbak91.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "VolumeRestore",
+          "item": "https://dbak91.co.uk/projects/volumerestore.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>try{var requestedTheme=new URLSearchParams(location.search).get('theme');var savedTheme=DbakPrivacy.getItem('theme');var theme=requestedTheme==='dark'||requestedTheme==='light'?requestedTheme:savedTheme;if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css?v=site-polish-20261111">
+</head>
+<body class="project-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/" aria-label="Dbak91 home"><img class="brand-logo" src="../logo-header.png" alt="" width="48" height="48" decoding="async">Dbak91</a>
+<nav aria-label="Main"><ul>
+<li><a href="/">Home</a></li>
+<li class="nav-work-desktop"><a href="/#projects">Work</a></li>
+<li><a href="../services.html">Services</a></li>
+<li><a href="../cv.html">CV</a></li>
+<li><a href="../personal.html">About</a></li>
+<li><a href="/#contact">Contact</a></li>
+<li><a href="../ai-playground.html">AI Playground</a></li>
+</ul></nav>
+<button class="theme-toggle" type="button" aria-pressed="false">☾ <span>Dark mode</span></button>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> / VolumeRestore</p>
+<section class="page-intro"><span class="eyebrow">Independent project / Android app / Open source</span><h1>VolumeRestore</h1><p class="lead">Does your Android phone turn the volume down every time it connects to your car? Some Android versions and Pixel phones lower media volume when a USB or Bluetooth device is registered as headphones. VolumeRestore is a free Android app that puts it back within about a second.</p>
+<div class="actions"><a class="btn" href="https://github.com/dbak91/VolumeRestore">Explore the source <span aria-hidden="true">↗</span></a><a class="btn alt" href="/#projects">All projects</a></div></section>
+<section class="split-section"><div><span class="section-code">01 / The problem</span><h2>Your volume.<br>Restored.</h2></div><div><p>Android can automatically lower media volume when it detects headphones. If a car stereo or external speaker is mistaken for headphones, you have to raise the volume again yourself.</p><p>VolumeRestore monitors media volume and restores your chosen level when it detects the configured trigger, automating that intervention.</p><p><strong>Who it helps:</strong> drivers and speaker users whose car stereo or external speaker is mistaken for headphones, so the volume drops from full to low without warning and has to be turned up again by hand, sometimes while driving.</p></div></section>
+<section class="split-section"><div><span class="section-code">02 / Implementation</span><h2>What it does.</h2></div><div><ul class="feat"><li>Monitors media volume in the background</li><li>Restores volume when a configured trigger level is reached</li><li>Configurable restore level (full or a set value)</li><li>Aimed at Android 17+ / Pixel behaviour</li></ul><h3>Tech stack</h3><ul class="tags"><li><img class="tag-logo" src="../images/stack/csharp.svg" alt="" width="16" height="16" decoding="async">C#</li><li><img class="tag-logo" src="../images/stack/dotnet.svg" alt="" width="16" height="16" decoding="async">.NET MAUI</li><li><img class="tag-logo" src="../images/stack/android.svg" alt="" width="16" height="16" decoding="async">Android</li></ul><p class="credit">Tech logos from <a href="https://github.com/devicons/devicon">Devicon</a> (MIT). The Android robot is reproduced from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Android is a trademark of Google LLC.</p></div></section>
+<section class="split-section"><div><span class="section-code">03 / In use</span><h2>The application.</h2></div><ul class="shots"><li><figure><picture><source srcset="../images/volumerestore.webp" type="image/webp"><img src="../images/volumerestore.png" alt="Screenshot of the VolumeRestore Android app" width="864" height="1920" loading="lazy"></picture></figure></li></ul></section>
+<section class="split-section"><div><span class="section-code">04 / Getting started</span><h2>Install and<br>switch it on.</h2></div><div><details class="info info--block"><summary><span>How the default levels work.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>With the default settings, a change of media volume to level 6 is restored to level 25 (full volume). Pressing the volume buttons to level 5 or 7 pauses restoring for one minute, so you can still adjust the volume yourself. All levels and the pause length can be changed in the app.</p></details><ol><li>Download the APK from the <a href="https://github.com/dbak91/VolumeRestore/releases/latest">latest VolumeRestore release on GitHub</a>. It is sideloaded, not distributed through Google Play.</li><li>Open the APK in a file manager app and, if prompted, allow that app to install unknown apps.</li><li>Install, open VolumeRestore and turn on <strong>Event Monitoring</strong>. The status shows <strong>ACTIVE</strong> when it is running.</li></ol><details class="info info--block"><summary><span>Privacy and limits: offline, no telemetry, Android 7+ on ARM64.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>VolumeRestore works entirely on the device. It does not request internet access, send telemetry or collect personal data; settings are stored locally. It needs Android 7.0 or later on an ARM64 device. Monitoring runs as a foreground service: Force stop ends it, and after restarting the phone you open the app once to start it again.</p></details></div></section>
+<p>Need an Android tool built around your own problem? I build <a href="../services.html#android-apps">custom sideloaded Android apps from £300</a>.</p>
+<p><a href="/">&larr; Home</a> · <a href="https://github.com/dbak91/VolumeRestore">GitHub repo</a></p>
+</div></main>
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> Dbak91</span><a href="../services.html">Independent weekend services ↗</a></div><nav class="legal-links" aria-label="Site and legal links"><a href="../blog.html">Blog</a><a href="../privacy.html">Privacy</a><a href="../cookies.html#settings">Cookies &amp; storage</a><a href="../terms.html">Service information &amp; cancellation</a><a href="../accessibility.html">Accessibility</a></nav></footer>
+<script src="../assets/main.js?v=chat-polish-20261113e"></script>
+</body>
+</html>

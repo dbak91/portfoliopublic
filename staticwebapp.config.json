@@ -1,0 +1,39 @@
+{
+  "globalHeaders": {
+    "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; connect-src 'self' https://api.github.com https://dbak91-ai-playground.azurewebsites.net; font-src 'self'; object-src 'none'; base-uri 'self'; frame-src 'none'; frame-ancestors 'none'; form-action 'self' mailto:; upgrade-insecure-requests",
+    "Referrer-Policy": "no-referrer",
+    "Strict-Transport-Security": "max-age=10886400; includeSubDomains",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()"
+  },
+  "routes": [
+    {
+      "route": "/projects/Learn2Sign",
+      "redirect": "/projects/Learn2Sign/",
+      "statusCode": 301
+    },
+    {
+      "route": "/projects/Learn2Sign/*",
+      "headers": {
+        "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; media-src 'self' blob:; connect-src 'self' https:; font-src 'self' data: https:; object-src 'none'; base-uri 'self'; frame-src https: data:; frame-ancestors 'none'; form-action 'self' mailto:; upgrade-insecure-requests",
+        "Referrer-Policy": "strict-origin-when-cross-origin"
+      }
+    },
+    { "route": "/prototypes/*", "headers": { "X-Robots-Tag": "noindex, nofollow" } },
+    { "route": "/a-star-cleaning/*", "headers": { "X-Robots-Tag": "noindex, nofollow" } },
+    {
+      "route": "/projects/build-your-own-communicator.html",
+      "redirect": "/projects/custom-soundboard-lite.html",
+      "statusCode": 301
+    },
+    { "route": "/index.html", "redirect": "/", "statusCode": 301 },
+    { "route": "/404.html", "headers": { "X-Robots-Tag": "noindex" } },
+    { "route": "/Screenshot_20261022-221052.png", "redirect": "/images/colouridentifier-screenshot.png", "statusCode": 301 },
+    { "route": "/Screenshot_20261016-114913.png", "redirect": "/images/millie-french-bulldog.jpg", "statusCode": 301 },
+    { "route": "/Screenshot_20261016-115152.png", "redirect": "/images/betsy-jack-russell.jpg", "statusCode": 301 }
+  ],
+  "responseOverrides": {
+    "404": { "rewrite": "/404.html" }
+  }
+}

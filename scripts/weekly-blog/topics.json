@@ -1,0 +1,122 @@
+[
+  {
+    "id": "small-website-cost-uk",
+    "idea": "How much a small business website costs in the UK, using my published package prices as the worked example: what you pay once for the build, and what you keep paying for afterwards (domain and hosting).",
+    "link": "/services.html#pricing",
+    "sources": []
+  },
+  {
+    "id": "one-page-or-five-pages",
+    "idea": "One page or five: how a sole trader can tell which their first website needs.",
+    "link": "/services.html#pricing",
+    "sources": []
+  },
+  {
+    "id": "sideload-android-app-safely",
+    "idea": "How to sideload an Android app safely: what an APK is, the permission to install apps from a source, only downloading from the official page, and switching the permission off again afterwards.",
+    "link": "/services.html#android-apps",
+    "sources": []
+  },
+  {
+    "id": "android-car-volume-drop",
+    "idea": "Why Android turns the volume down when it connects to some car stereos and speakers, and how my VolumeRestore app puts it back.",
+    "link": "/projects/volumerestore.html",
+    "sources": ["projects/volumerestore.html"]
+  },
+  {
+    "id": "rdp-security-prompt",
+    "idea": "Why Windows asks the same security question every time you open a trusted but unsigned .rdp file, and how RdpOneClick gets it back to one click.",
+    "link": "/projects/rdponeclick.html",
+    "sources": ["projects/rdponeclick.html"]
+  },
+  {
+    "id": "old-tablet-aac",
+    "idea": "Turning an old Android tablet into a simple talking picture board with the free James Sounds Lite edition.",
+    "link": "/projects/james-sounds.html",
+    "sources": ["projects/james-sounds.html", "projects/custom-soundboard-lite.html"]
+  },
+  {
+    "id": "domains-and-hosting",
+    "idea": "Domains and hosting explained for sole traders: what each one is, who should own the accounts, and what to check before you buy.",
+    "link": "/services.html#hosting",
+    "sources": []
+  },
+  {
+    "id": "round-of-corrections",
+    "idea": "What a round of corrections means on a website project, and how to give feedback that gets you the changes you want.",
+    "link": "/services.html#process",
+    "sources": []
+  },
+  {
+    "id": "booking-vs-online-shop",
+    "idea": "A booking system or hosted payment page isn't an online shop: the difference, and which one a small business actually needs.",
+    "link": "/services.html#payments",
+    "sources": []
+  },
+  {
+    "id": "what-to-send-developer",
+    "idea": "What to get ready before your website build starts: words, photos, logo, examples you like and the accounts you'll need, but never your passwords.",
+    "link": "/services.html#contact",
+    "sources": []
+  },
+  {
+    "id": "access-without-passwords",
+    "idea": "Why you should never send a web developer your passwords, and the general ways to give someone access to your hosting or domain instead.",
+    "link": "/services.html#hosting",
+    "sources": []
+  },
+  {
+    "id": "colour-blind-design",
+    "idea": "Designing websites as a colour-blind developer: why I ask for your eye on colours and work from examples.",
+    "link": "/services.html#skills-limits",
+    "sources": []
+  },
+  {
+    "id": "file-picker-newest-first",
+    "idea": "Getting Android's file picker to show your newest files first, and how my SortNewest app does it automatically.",
+    "link": "/projects/sortnewest.html",
+    "sources": ["projects/sortnewest.html"]
+  },
+  {
+    "id": "colour-from-photo",
+    "idea": "How to find the exact colour of something in a photo or screenshot on Android, with ColourIdentifier.",
+    "link": "/projects/colouridentifier.html",
+    "sources": ["projects/colouridentifier.html"]
+  },
+  {
+    "id": "github-download-alerts",
+    "idea": "Getting a notification when your GitHub releases are downloaded, and why I built GitHubDownloadNotifier.",
+    "link": "/projects/githubdownloadnotifier.html",
+    "sources": ["projects/githubdownloadnotifier.html"]
+  },
+  {
+    "id": "weekend-developer",
+    "idea": "What hiring a weekend web developer is really like: when I reply, how delivery estimates work, and why it keeps prices low.",
+    "link": "/services.html#process",
+    "sources": []
+  },
+  {
+    "id": "static-sites",
+    "idea": "Why a simple static website is quick, cheap to host and easy to move, and when you need something more.",
+    "link": "/services.html#pricing",
+    "sources": []
+  },
+  {
+    "id": "website-handover",
+    "idea": "What you should get when a website is handed over to you, and how the 30-day fix promise on mine works.",
+    "link": "/services.html#process",
+    "sources": []
+  },
+  {
+    "id": "accessibility-basics",
+    "idea": "Accessibility basics every small business website should get right: text size, contrast, image descriptions, link wording and forms.",
+    "link": "/accessibility.html",
+    "sources": ["accessibility.html"]
+  },
+  {
+    "id": "everyday-tech-help",
+    "idea": "The everyday tech problems I'll help with for free (Android phones, Fire TV Sticks, Windows PCs), and what to tell me so I can help quickly.",
+    "link": "/services.html#advice",
+    "sources": []
+  }
+]

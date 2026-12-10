@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>New design | Websites &amp; Android apps for small businesses | Dbak91</title>
+<meta name="description" content="Simple, affordable websites and custom Android tools for sole traders and small businesses across the UK. Plain-English advice, fixed starting prices, and real examples.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://dbak91.co.uk/new-design.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Dbak91">
+<meta property="og:title" content="Websites & Android apps for small businesses | Dbak91">
+<meta property="og:description" content="Simple websites and custom Android tools for sole traders and small businesses. Plain-English advice and fixed starting prices.">
+<meta property="og:url" content="https://dbak91.co.uk/new-design.html">
+<meta property="og:image" content="https://dbak91.co.uk/images/social-preview-square.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/privacy.css">
+<script src="assets/privacy-controls.js"></script>
+<style>
+:root {
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --ink: #1d2430;
+  --muted: #5b6472;
+  --line: #e2ddd2;
+  --accent: #1f7a5c;
+  --accent-ink: #ffffff;
+  --accent-soft: #e4f1ec;
+  --warm: #f2c46d;
+  --radius: 14px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #141a20;
+    --surface: #1c2430;
+    --ink: #f1f3f5;
+    --muted: #aab3bf;
+    --line: #2e3947;
+    --accent: #5fc39f;
+    --accent-ink: #0d1714;
+    --accent-soft: #1d3a31;
+    --warm: #f2c46d;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #141a20;
+  --surface: #1c2430;
+  --ink: #f1f3f5;
+  --muted: #aab3bf;
+  --line: #2e3947;
+  --accent: #5fc39f;
+  --accent-ink: #0d1714;
+  --accent-soft: #1d3a31;
+  --warm: #f2c46d;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+img { max-width: 100%; height: auto; display: block; }
+a { color: var(--accent); }
+.wrap { width: min(1100px, calc(100% - 32px)); margin: 0 auto; }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 16px; background: var(--surface); padding: 8px 12px; z-index: 5; }
+
+.topbar { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 0; flex-wrap: wrap; }
+.brand { font-weight: 700; color: var(--ink); text-decoration: none; }
+.topbar nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 15px; }
+.topbar nav a { color: var(--muted); text-decoration: none; }
+.topbar nav a:hover { color: var(--ink); text-decoration: underline; }
+
+.hero { padding: 48px 0 40px; display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 40px; align-items: center; }
+.eyebrow { display: inline-block; background: var(--accent-soft); color: var(--accent); font-weight: 600; font-size: 14px; padding: 6px 12px; border-radius: 999px; }
+h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); line-height: 1.08; margin: 16px 0 16px; letter-spacing: -0.02em; }
+h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.15; margin: 0 0 12px; letter-spacing: -0.01em; }
+h3 { font-size: 1.2rem; margin: 0 0 8px; }
+.lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 24px; max-width: 34em; }
+.actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 14px 22px; border-radius: 10px; font-weight: 600; text-decoration: none; border: 2px solid var(--accent); }
+.btn-primary { background: var(--accent); color: var(--accent-ink); }
+.btn-ghost { color: var(--accent); background: transparent; }
+.btn:focus-visible, .topbar a:focus-visible, a:focus-visible { outline: 3px solid var(--warm); outline-offset: 3px; }
+
+.hero-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; box-shadow: 0 12px 30px rgba(0,0,0,0.06); }
+.hero-card img { border-radius: 10px; border: 1px solid var(--line); }
+.hero-card p { margin: 14px 0 0; color: var(--muted); font-size: 15px; }
+
+section { padding: 48px 0; }
+.section-intro { color: var(--muted); max-width: 40em; margin: 0 0 28px; }
+
+.who { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.card p { margin: 0; color: var(--muted); font-size: 15px; }
+.icon { width: 40px; height: 40px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); display: grid; place-items: center; margin-bottom: 14px; }
+.icon svg { width: 22px; height: 22px; }
+
+.steps { counter-reset: step; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; list-style: none; padding: 0; margin: 0; }
+.steps li { counter-increment: step; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+.steps li::before { content: counter(step); display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-weight: 700; margin-bottom: 12px; }
+.steps p { margin: 0; color: var(--muted); font-size: 15px; }
+
+.prices { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.price { display: flex; flex-direction: column; }
+.price .amount { font-size: 2rem; font-weight: 700; margin: 4px 0 8px; }
+.price ul { padding-left: 18px; margin: 12px 0 0; color: var(--muted); font-size: 15px; }
+.price.featured { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.tag { font-size: 13px; color: var(--accent); font-weight: 600; }
+.fine { font-size: 14px; color: var(--muted); margin-top: 16px; }
+
+.work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.work figure { margin: 0; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; display: flex; justify-content: center; align-items: center; min-height: 220px; }
+.work figure img { max-height: 340px; width: auto; height: auto; }
+.work.sites figure { min-height: 0; aspect-ratio: 16 / 10; }
+.work.sites figure img { max-height: none; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+.work .card-body { padding-top: 16px; }
+.work .card-body p { margin: 0 0 10px; }
+.work .pill { display: inline-block; font-size: 13px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 2px 10px; margin-right: 4px; }
+
+.split { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.split .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; align-items: start; }
+.split ul { padding-left: 20px; margin: 0; }
+.split li { margin-bottom: 10px; }
+
+.faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq p { color: var(--muted); margin: 10px 0 0; }
+
+.final { text-align: center; padding: 64px 0; }
+.final p { color: var(--muted); max-width: 36em; margin: 0 auto 24px; }
+
+footer { padding: 28px 0 40px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+footer a { color: var(--muted); }
+
+@media (max-width: 860px) {
+  .hero, .split .wrap { grid-template-columns: 1fr; }
+  .who, .steps, .prices, .work { grid-template-columns: 1fr; }
+}
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  .wrap { width: calc(100% - 32px); }
+  .btn { width: 100%; text-align: center; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+  <header class="topbar">
+    <a class="brand" href="/">Dbak91</a>
+    <nav aria-label="Main">
+      <a href="services.html#pricing">Prices</a>
+      <a href="#examples">Examples</a>
+      <a href="#work">My work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title" style="padding-top:24px">
+      <div>
+        <span class="eyebrow">For sole traders &amp; small businesses</span>
+        <h1 id="hero-title">A simple website, or a custom app, that does one job well.</h1>
+        <p class="lead">I build affordable websites and custom Android tools for UK sole traders and small businesses. You get clear prices, plain-English explanations and a finished product you can actually use.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#contact">Tell me what you need</a>
+          <a class="btn btn-ghost" href="#examples">See examples</a>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="logo.png" alt="Dbak91 logo: Software and Web Services" width="600" height="600" loading="eager">
+        <p>Dbak91: websites, Android apps and plain-English tech advice.</p>
+      </figure>
+    </section>
+
+    <section aria-labelledby="who-title">
+      <h2 id="who-title">Is this for you?</h2>
+      <p class="section-intro">If you run a small business on your own or with a few people, you probably need one of these three things.</p>
+      <div class="who">
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20"/></svg></div>
+          <h3>You need a website</h3>
+          <p>A clear page that tells people what you do, where you are and how to contact you. No jargon, no hidden costs.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4"/></svg></div>
+          <h3>You need a small app</h3>
+          <p>A tool that saves you time, like a reminder, a log or a file helper. Built for your phone and shared directly with you.</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-2a7 7 0 0 1 7-7h2a7 7 0 0 1 7 7v2"/></svg></div>
+          <h3>You are not sure yet</h3>
+          <p>Tell me what you are trying to achieve. I will explain the options in plain English, free or paid, before you spend anything.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="examples" aria-labelledby="examples-title">
+      <h2 id="examples-title">Example websites</h2>
+      <p class="section-intro">Real screenshots of websites I have built. Click any one to see it live.</p>
+      <div class="work sites">
+        <article class="card">
+          <a href="https://dbak91.github.io/AnnettesScents2/"><figure><img src="images/examples/annettescents.png" alt="Annette's Scents candle shop website homepage" width="1280" height="800" loading="lazy"></figure></a>
+          <div class="card-body"><span class="pill">Small shop</span><h3>Annette's Scents</h3><p>A warm, simple site for a handmade candle business. <a href="https://dbak91.github.io/AnnettesScents2/">View site ↗</a></p></div>
+        </article>
+        <article class="card">
+          <a href="https://dbak91.github.io/Astar/"><figure><img src="images/examples/astar.png" alt="Astar exterior cleaning website homepage" width="1280" height="800" loading="lazy"></figure></a>
+          <div class="card-body"><span class="pill">Local trade</span><h3>Astar</h3><p>A clear, contact-first site for an exterior cleaning business. <a href="https://dbak91.github.io/Astar/">View site ↗</a></p></div>
+        </article>
+        <article class="card">
+          <a href="prototypes/prototype-2/index.html"><figure><img src="images/examples/titan-prototype-2.png" alt="TitanBuildPC storefront prototype homepage" width="1280" height="800" loading="lazy"></figure></a>
+          <div class="card-body"><span class="pill">Storefront · in progress</span><h3>TitanBuildPC</h3><p>Shop prototypes for a PC seller, with search and a product finder. <a href="prototypes/prototype-1/index.html">Prototype 1 ↗</a> · <a href="prototypes/prototype-2/index.html">Prototype 2 ↗</a></p></div>
+        </article>
+        <article class="card">
+          <a href="https://dbak91.github.io/templateSites/"><figure><img src="images/examples/templates.png" alt="Website templates collection homepage" width="1280" height="800" loading="lazy"></figure></a>
+          <div class="card-body"><span class="pill">Templates</span><h3>Three website designs</h3><p>Starting points to help you pick a look for your own site. <a href="https://dbak91.github.io/templateSites/">View templates ↗</a></p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" aria-labelledby="apps-title">
+      <h2 id="apps-title">Android apps and tools</h2>
+      <p class="section-intro">Small apps I have built and released. Each one started as a specific, everyday problem.</p>
+      <div class="work">
+        <article class="card">
+          <figure><picture><source srcset="images/colouridentifier-screenshot.webp" type="image/webp"><img src="images/colouridentifier-screenshot.png" alt="ColourIdentifier Android app showing a sampled lime green colour with CSS hex and RGB values" width="864" height="1703" loading="lazy"></picture></figure>
+          <div class="card-body">
+            <span class="pill">Android app</span>
+            <h3>ColourIdentifier</h3>
+            <p>Pick a point on any image or screenshot and get its colour name, hex and RGB values. Useful for matching brand colours.</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><picture><source srcset="images/volumerestore.webp" type="image/webp"><img src="images/volumerestore.png" alt="VolumeRestore Android app screenshot" width="864" height="1920" loading="lazy"></picture></figure>
+          <div class="card-body">
+            <span class="pill">Android app</span>
+            <h3>VolumeRestore</h3>
+            <p>Restores your chosen volume when Android wrongly lowers it for a car stereo or speaker.</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><picture><source srcset="images/sortnewest.webp" type="image/webp"><img src="images/sortnewest.png" alt="SortNewest Android app screenshot" width="864" height="1735" loading="lazy"></picture></figure>
+          <div class="card-body">
+            <span class="pill">Android app</span>
+            <h3>SortNewest</h3>
+            <p>Sets file pickers to show the newest files first, so you stop scrolling for the file you just saved.</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="images/rdponeclick.png" alt="RdpOneClick Windows utility screenshot" width="612" height="609" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="pill">Windows utility</span>
+            <h3>RdpOneClick</h3>
+            <p>Removes a repetitive security prompt so trusted remote desktop files open in one click.</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><picture><source srcset="images/githubdownloadnotifier.webp" type="image/webp"><img src="images/githubdownloadnotifier.png" alt="GitHubDownloadNotifier Android app screenshot" width="864" height="1920" loading="lazy"></picture></figure>
+          <div class="card-body">
+            <span class="pill">Android app</span>
+            <h3>GitHubDownloadNotifier</h3>
+            <p>Watches GitHub releases on a schedule and sends a notification, so you never miss an update.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="split" aria-labelledby="how-title">
+      <div class="wrap">
+        <div>
+          <h2 id="how-title">How it works</h2>
+          <p class="section-intro" style="margin:0">No long meetings and no surprises. Most small projects follow the same three steps.</p>
+        </div>
+        <ol class="steps" style="grid-template-columns:1fr">
+          <li><h3>Tell me what you need</h3><p>Send a short message about your business or idea. I will reply in plain English and suggest the simplest option.</p></li>
+          <li><h3>Agree a fixed price</h3><p>You get a written quote before any work starts. You can cancel within the terms on the service information page.</p></li>
+          <li><h3>Review and launch</h3><p>You see the work in stages and sign off before it goes live. I help with hosting and handover.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section aria-labelledby="prices-title">
+      <h2 id="prices-title">Clear starting prices</h2>
+      <p class="section-intro">Each price is a starting point. The exact cost depends on what you need, and you will always see it before you commit.</p>
+      <div class="prices">
+        <article class="card price">
+          <span class="tag">Websites</span>
+          <h3>Starter website</h3>
+          <div class="amount">£55</div>
+          <p class="fine" style="margin:0">A simple one-page site for a sole trader or new business.</p>
+          <ul><li>Mobile-friendly layout</li><li>Contact details and enquiry form</li></ul>
+        </article>
+        <article class="card price featured">
+          <span class="tag">Most popular</span>
+          <h3>Business website</h3>
+          <div class="amount">£110</div>
+          <p class="fine" style="margin:0">A fuller site with several pages for an established business.</p>
+          <ul><li>Multiple pages</li><li>Google-friendly setup</li><li>Simple content updates</li></ul>
+        </article>
+        <article class="card price">
+          <span class="tag">Android apps</span>
+          <h3>Custom app</h3>
+          <div class="amount">from £300</div>
+          <p class="fine" style="margin:0">A tool built for your exact task, shared directly with you.</p>
+          <ul><li>Sideloaded, not on Google Play</li><li>Plain-English handover</li></ul>
+        </article>
+      </div>
+      <p class="fine">Prices are starting points in GBP. <a href="services.html#pricing">See full details</a>. Technology advice is free or paid, and I will tell you which before we begin.</p>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Common questions</h2>
+      <details><summary>Do I need to know anything about technology?</summary><p>No. I explain each choice in plain English and make the decisions I can on your behalf, checking with you where it matters.</p></details>
+      <details><summary>Will my app be on the Google Play Store?</summary><p>Usually not. Custom apps are shared directly as sideloaded installs. I will tell you clearly if another route would suit you better.</p></details>
+      <details><summary>How quickly can you help?</summary><p>I work on projects primarily at weekends, with limited capacity. Send your enquiry and I will tell you when I can start.</p></details>
+    </section>
+
+    <section class="final" id="contact" aria-labelledby="final-title">
+      <h2 id="final-title">Tell me what would make your life easier.</h2>
+      <p>A website for your business, an Android tool, or help choosing. Send a short message and I will reply with the options.</p>
+      <div class="actions" style="justify-content:center">
+        <a class="btn btn-primary" href="/#contact">Send an enquiry</a>
+        <a class="btn btn-ghost" href="mailto:hello@dbak91.co.uk">hello@dbak91.co.uk</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Dbak91 · UK-wide projects · Primarily weekends</span>
+    <nav aria-label="Legal and accessibility">
+      <a href="/">Original homepage</a> ·
+      <a href="privacy.html">Privacy</a> ·
+      <a href="cookies.html#settings">Cookies &amp; storage</a> ·
+      <a href="terms.html">Service information</a> ·
+      <a href="accessibility.html">Accessibility</a>
+    </nav>
+  </div>
+</footer>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

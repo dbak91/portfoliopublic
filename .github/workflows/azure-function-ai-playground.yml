@@ -1,0 +1,48 @@
+name: Deploy AI Playground Function
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "api/**"
+      - ".github/workflows/azure-function-ai-playground.yml"
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sign in to Azure
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_FUNCTION_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Package Function
+        working-directory: api
+        run: zip -r ../function-package.zip host.json package.json package-lock.json src
+
+      - name: Deploy Function
+        run: >-
+          az functionapp deployment source config-zip
+          --name dbak91-ai-playground
+          --resource-group IntelliHResource
+          --src function-package.zip
+          --build-remote true
+          --timeout 600
+
+      - name: Enable public endpoints
+        run: >-
+          az functionapp config appsettings set
+          --name dbak91-ai-playground
+          --resource-group IntelliHResource
+          --settings CHAT_ENABLED=true CONTACT_ENABLED=true WEB_SEARCH_ENABLED=true WEB_SEARCH_DAILY_LIMIT=40
+          --only-show-errors
+          --output none

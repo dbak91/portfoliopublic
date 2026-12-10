@@ -1,0 +1,584 @@
+{
+  "letters": [
+    {
+      "Gloss": "a",
+      "Media": "bsl/letters/a.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter A.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "b",
+      "Media": "bsl/letters/b.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter B.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "c",
+      "Media": "bsl/letters/c.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter C.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "d",
+      "Media": "bsl/letters/d.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter D.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "e",
+      "Media": "bsl/letters/e.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter E.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "f",
+      "Media": "bsl/letters/f.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter F.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "g",
+      "Media": "bsl/letters/g.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter G.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "h",
+      "Media": "bsl/letters/h.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter H.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "i",
+      "Media": "bsl/letters/i.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter I.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "j",
+      "Media": "bsl/letters/j.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter J.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "k",
+      "Media": "bsl/letters/k.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter K.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "l",
+      "Media": "bsl/letters/l.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter L.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "m",
+      "Media": "bsl/letters/m.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter M.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "n",
+      "Media": "bsl/letters/n.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter N.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "o",
+      "Media": "bsl/letters/o.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter O.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "p",
+      "Media": "bsl/letters/p.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter P.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "q",
+      "Media": "bsl/letters/q.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter Q.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "r",
+      "Media": "bsl/letters/r.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter R.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "s",
+      "Media": "bsl/letters/s.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter S.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "t",
+      "Media": "bsl/letters/t.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter T.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "u",
+      "Media": "bsl/letters/u.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter U.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "v",
+      "Media": "bsl/letters/v.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter V.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "w",
+      "Media": "bsl/letters/w.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter W.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "x",
+      "Media": "bsl/letters/x.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter X.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "y",
+      "Media": "bsl/letters/y.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter Y.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    },
+    {
+      "Gloss": "z",
+      "Media": "bsl/letters/z.svg",
+      "Poster": "",
+      "Source": "Wikimedia Commons, File:BSL letter Z.svg, user:Coloringbuddymike",
+      "Licence": "CC-BY-SA-3.0",
+      "Creator": "",
+      "SourceUrl": "",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": []
+    }
+  ],
+  "numbers": [
+    {
+      "Gloss": "1",
+      "Media": "bsl/numbers/1.mp4",
+      "Poster": "bsl/numbers/1.jpg",
+      "Source": "Wikimedia Commons, BSL number 1",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37636790",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "one"
+      ]
+    },
+    {
+      "Gloss": "2",
+      "Media": "bsl/numbers/2.mp4",
+      "Poster": "bsl/numbers/2.jpg",
+      "Source": "Wikimedia Commons, BSL number 2",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37645364",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "two"
+      ]
+    },
+    {
+      "Gloss": "3",
+      "Media": "bsl/numbers/3.mp4",
+      "Poster": "bsl/numbers/3.jpg",
+      "Source": "Wikimedia Commons, BSL number 3",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37723642",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "three"
+      ]
+    },
+    {
+      "Gloss": "4",
+      "Media": "bsl/numbers/4.mp4",
+      "Poster": "bsl/numbers/4.jpg",
+      "Source": "Wikimedia Commons, BSL number 4",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37723707",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "four"
+      ]
+    },
+    {
+      "Gloss": "5",
+      "Media": "bsl/numbers/5.mp4",
+      "Poster": "bsl/numbers/5.jpg",
+      "Source": "Wikimedia Commons, BSL number 5",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37723999",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "five"
+      ]
+    },
+    {
+      "Gloss": "6",
+      "Media": "bsl/numbers/6.mp4",
+      "Poster": "bsl/numbers/6.jpg",
+      "Source": "Wikimedia Commons, BSL number 6",
+      "Licence": "CC-BY-SA-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37724133",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "six"
+      ]
+    },
+    {
+      "Gloss": "7",
+      "Media": "bsl/numbers/7.mp4",
+      "Poster": "bsl/numbers/7.jpg",
+      "Source": "Wikimedia Commons, BSL number 7",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37794397",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "seven"
+      ]
+    },
+    {
+      "Gloss": "8",
+      "Media": "bsl/numbers/8.mp4",
+      "Poster": "bsl/numbers/8.jpg",
+      "Source": "Wikimedia Commons, BSL number 8",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37794398",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "eight"
+      ]
+    },
+    {
+      "Gloss": "9",
+      "Media": "bsl/numbers/9.mp4",
+      "Poster": "bsl/numbers/9.jpg",
+      "Source": "Wikimedia Commons, BSL number 9",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37794396",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "nine"
+      ]
+    },
+    {
+      "Gloss": "10",
+      "Media": "bsl/numbers/10.mp4",
+      "Poster": "bsl/numbers/10.jpg",
+      "Source": "Wikimedia Commons, BSL number 10",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37794399",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "ten"
+      ]
+    },
+    {
+      "Gloss": "11",
+      "Media": "bsl/numbers/11.mp4",
+      "Poster": "bsl/numbers/11.jpg",
+      "Source": "Wikimedia Commons, BSL number 11",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37813262",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "eleven"
+      ]
+    },
+    {
+      "Gloss": "12",
+      "Media": "bsl/numbers/12.mp4",
+      "Poster": "bsl/numbers/12.jpg",
+      "Source": "Wikimedia Commons, BSL number 12",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37813293",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "twelve"
+      ]
+    },
+    {
+      "Gloss": "13",
+      "Media": "bsl/numbers/13.mp4",
+      "Poster": "bsl/numbers/13.jpg",
+      "Source": "Wikimedia Commons, BSL number 13",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37813509",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "thirteen"
+      ]
+    },
+    {
+      "Gloss": "14",
+      "Media": "bsl/numbers/14.mp4",
+      "Poster": "bsl/numbers/14.jpg",
+      "Source": "Wikimedia Commons, BSL number 14",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37813830",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "fourteen"
+      ]
+    },
+    {
+      "Gloss": "15",
+      "Media": "bsl/numbers/15.mp4",
+      "Poster": "bsl/numbers/15.jpg",
+      "Source": "Wikimedia Commons, BSL number 15",
+      "Licence": "CC-BY-SA-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37813875",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "fifteen"
+      ]
+    },
+    {
+      "Gloss": "16",
+      "Media": "bsl/numbers/16.mp4",
+      "Poster": "bsl/numbers/16.jpg",
+      "Source": "Wikimedia Commons, BSL number 16",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37814303",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "sixteen"
+      ]
+    },
+    {
+      "Gloss": "17",
+      "Media": "bsl/numbers/17.mp4",
+      "Poster": "bsl/numbers/17.jpg",
+      "Source": "Wikimedia Commons, BSL number 17",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37814301",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "seventeen"
+      ]
+    },
+    {
+      "Gloss": "18",
+      "Media": "bsl/numbers/18.mp4",
+      "Poster": "bsl/numbers/18.jpg",
+      "Source": "Wikimedia Commons, BSL number 18",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37814302",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "eighteen"
+      ]
+    },
+    {
+      "Gloss": "19",
+      "Media": "bsl/numbers/19.mp4",
+      "Poster": "bsl/numbers/19.jpg",
+      "Source": "Wikimedia Commons, BSL number 19",
+      "Licence": "CC-BY-4.0",
+      "Creator": "Nathanael Farley",
+      "SourceUrl": "https://commons.wikimedia.org/?curid=37814304",
+      "VariantId": "",
+      "Clearance": null,
+      "Aliases": [
+        "nineteen"
+      ]
+    }
+  ]
+}

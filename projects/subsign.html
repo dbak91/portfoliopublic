@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SubSign for VLC: Signing Overlay Prototype | Dbak91</title>
+<meta name="description" content="Explore SubSign, my £1.20 signing overlay prototype for VLC on Windows. Watch demos, compare signer modes and buy through Gumroad or Stripe.">
+<link rel="canonical" href="https://dbak91.co.uk/projects/subsign.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Dbak91">
+<meta property="og:title" content="SubSign for VLC: Signing Overlay Prototype | Dbak91">
+<meta property="og:description" content="Explore SubSign, my £1.20 signing overlay prototype for VLC on Windows. Watch demos, compare signer modes and buy through Gumroad or Stripe.">
+<meta property="og:url" content="https://dbak91.co.uk/projects/subsign.html">
+<meta property="og:image" content="https://dbak91.co.uk/images/social/projects-subsign.jpg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="SubSign signing overlay for VLC">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SubSign for VLC: Signing Overlay Prototype | Dbak91">
+<meta name="twitter:description" content="Explore SubSign, my £1.20 signing overlay prototype for VLC on Windows. Watch demos, compare signer modes and buy through Gumroad or Stripe.">
+<meta name="twitter:image" content="https://dbak91.co.uk/images/social/projects-subsign.jpg">
+<meta name="twitter:image:alt" content="SubSign signing overlay for VLC">
+<link rel="stylesheet" href="../assets/privacy.css">
+<script src="../assets/privacy-controls.js?v=dark-default-20261026"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://dbak91.co.uk/projects/subsign.html#app",
+  "name": "SubSign for VLC (prototype)",
+  "description": "Explore SubSign, my £1.20 signing overlay prototype for VLC on Windows. Watch demos, compare signer modes and buy through Gumroad or Stripe.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10 or 11 (64-bit)",
+  "url": "https://dbak91.co.uk/projects/subsign.html",
+  "screenshot": "https://dbak91.co.uk/images/subsign/shot-1-hybrid-filmed.jpg",
+  "isAccessibleForFree": false,
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "1.20",
+      "priceCurrency": "GBP",
+      "url": "https://softdevbaker.gumroad.com/l/ofgtjy"
+    },
+    {
+      "@type": "Offer",
+      "price": "1.20",
+      "priceCurrency": "GBP",
+      "url": "https://buy.stripe.com/cNi14p89l9oxdhHa569R601"
+    }
+  ],
+  "author": {
+    "@id": "https://dbak91.co.uk/#developer"
+  }
+}
+</script>
+<script>try{var requestedTheme=new URLSearchParams(location.search).get('theme');var savedTheme=DbakPrivacy.getItem('theme');var theme=requestedTheme==='dark'||requestedTheme==='light'?requestedTheme:savedTheme;if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css?v=site-polish-20261111">
+<link rel="stylesheet" href="../assets/subsign.css?v=20261126">
+</head>
+<body class="project-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/" aria-label="Dbak91 home"><img class="brand-logo" src="../logo-header.png" alt="" width="48" height="48" decoding="async">Dbak91</a>
+<nav aria-label="Main"><ul>
+<li><a href="/">Home</a></li>
+<li class="nav-work-desktop"><a href="/#projects">Work</a></li>
+<li><a href="../services.html">Services</a></li>
+<li><a href="../cv.html">CV</a></li>
+<li><a href="../personal.html">About</a></li>
+<li><a href="/#contact">Contact</a></li>
+<li><a href="../ai-playground.html">AI Playground</a></li>
+</ul></nav>
+<button class="theme-toggle" type="button" aria-pressed="false">☾ <span>Dark mode</span></button>
+</div></header>
+<main id="main"><div class="wrap subsign-page">
+<p class="crumbs"><a href="/">Home</a> / SubSign for VLC</p>
+<section class="page-intro subsign-intro"><div><span class="eyebrow">Windows app / Early prototype</span><h1>SubSign for VLC</h1><p class="lead">A signing companion for your films.</p><p>I built SubSign to place a signer in the corner of a video in VLC, timed to its English subtitles. Choose real filmed signers, an animated character, or a combination, while the original film stays unchanged.</p><p class="subsign-price"><strong>£1.20</strong> one-off purchase <span>Tax may apply at checkout.</span></p><div class="actions"><a class="btn" href="https://softdevbaker.gumroad.com/l/ofgtjy">Buy on Gumroad</a><a class="btn alt" href="https://buy.stripe.com/cNi14p89l9oxdhHa569R601">Buy with Stripe</a><a class="text-link" href="#demos">Watch the demos</a></div><p class="note">An experimental English-assisted signing and learning aid. It is not full natural BSL or a replacement for a qualified interpreter. <a href="#limitations">Read the current limitations</a>.</p></div><figure class="subsign-hero"><picture><source srcset="../images/subsign/shot-1-hybrid-filmed.webp" type="image/webp"><img src="../images/subsign/shot-1-hybrid-filmed.jpg" alt="A filmed SubSign signer over Sintel, beside the subtitle This blade has a dark past." width="1280" height="720" fetchpriority="high" decoding="async"></picture><figcaption>Filmed signing alongside the original picture and subtitles. <a href="#credits">Sintel and sign-clip credits</a>.</figcaption></figure></section>
+<section class="split-section"><div><span class="section-code">From subtitles to signing</span><h2>Your film.<br>A signing overlay.</h2></div><div><p>SubSign reads English <code>.srt</code> or <code>.vtt</code> subtitles and matches words and phrases to signing clips. It places those clips over VLC and follows playback, without re-encoding your film.</p><p>The current store release lists <strong>1,819 filmed signs</strong> from openly licensed collections and <strong>617 animated signs</strong>. The animations and BSL rules are still unreviewed drafts.</p><p>Simple matching uses Sign-Supported English (SSE), following English word order. A separate beta BSL rules mode handles some idioms, word meanings and ordering. It does not yet produce full natural BSL.</p></div></section>
+<section id="demos" aria-labelledby="demos-title"><div class="section-heading"><div><span class="section-code">See it in action</span><h2 id="demos-title">Two ways to watch.</h2></div><p>These short recordings show SubSign over Sintel. Both have visible English subtitles; use the player controls to play, pause or expand.</p></div><div class="subsign-media-grid">
+<figure class="subsign-demo"><video controls preload="none" playsinline width="1280" height="720" poster="../images/subsign/shot-1-hybrid-filmed.jpg" aria-label="Hybrid SubSign demo over Sintel with visible English subtitles"><source src="../images/subsign/subsign-sintel-hybrid-demo.mp4" type="video/mp4"><a href="../images/subsign/subsign-sintel-hybrid-demo.mp4">Download the hybrid demo</a></video><figcaption><h3>Hybrid: filmed + animated</h3><p>Real filmed signers, with an animated character filling vocabulary gaps.</p><a href="../images/subsign/subsign-sintel-hybrid-demo.mp4">Open the hybrid video</a></figcaption></figure>
+<figure class="subsign-demo"><video controls preload="none" playsinline width="1280" height="720" poster="../images/subsign/shot-3-animated-bsl.jpg" aria-label="Entirely animated SubSign demo over Sintel with visible English subtitles"><source src="../images/subsign/subsign-sintel-animated-demo.mp4" type="video/mp4"><a href="../images/subsign/subsign-sintel-animated-demo.mp4">Download the animated demo</a></video><figcaption><h3>Entirely animated</h3><p>The illustrated character signs throughout. These draft animations are still being refined.</p><a href="../images/subsign/subsign-sintel-animated-demo.mp4">Open the animated video</a></figcaption></figure>
+</div><p class="credit">The third signer option, <strong>Video only</strong>, uses filmed clips without animated gap-filling. Signer choice is separate from the Simple / beta BSL rules matching setting.</p></section>
+<section aria-labelledby="screenshots-title"><div class="section-heading"><div><span class="section-code">A closer look</span><h2 id="screenshots-title">SubSign on screen.</h2></div><p>Open any screenshot at full size to see the signer and subtitles.</p></div><div class="subsign-media-grid">
+<figure class="subsign-shot"><a href="../images/subsign/shot-1-hybrid-filmed.jpg" aria-label="View full-size screenshot of a filmed signer"><picture><source srcset="../images/subsign/shot-1-hybrid-filmed.webp" type="image/webp"><img src="../images/subsign/shot-1-hybrid-filmed.jpg" alt="A filmed signer in the lower-right corner of Sintel beside English subtitles" width="1280" height="720" loading="lazy" decoding="async"></picture></a><figcaption>Hybrid mode: a filmed signer.</figcaption></figure>
+<figure class="subsign-shot"><a href="../images/subsign/shot-2-hybrid-mix.jpg" aria-label="View full-size screenshot of hybrid signing"><picture><source srcset="../images/subsign/shot-2-hybrid-mix.webp" type="image/webp"><img src="../images/subsign/shot-2-hybrid-mix.jpg" alt="SubSign hybrid signing overlay on a Sintel scene with English subtitles" width="1280" height="720" loading="lazy" decoding="async"></picture></a><figcaption>Hybrid mode: signing alongside the film.</figcaption></figure>
+<figure class="subsign-shot"><a href="../images/subsign/shot-3-animated-bsl.jpg" aria-label="View full-size screenshot of the animated signer"><picture><source srcset="../images/subsign/shot-3-animated-bsl.webp" type="image/webp"><img src="../images/subsign/shot-3-animated-bsl.jpg" alt="An illustrated signer in the lower-right corner of Sintel beside the English dialogue" width="1280" height="720" loading="lazy" decoding="async"></picture></a><figcaption>Entirely animated mode with beta BSL rules.</figcaption></figure>
+<figure class="subsign-shot"><a href="../images/subsign/shot-4-animated-question.jpg" aria-label="View full-size screenshot of animated dialogue"><picture><source srcset="../images/subsign/shot-4-animated-question.webp" type="image/webp"><img src="../images/subsign/shot-4-animated-question.jpg" alt="SubSign animated character accompanying a subtitled question in Sintel" width="1280" height="720" loading="lazy" decoding="async"></picture></a><figcaption>Animated signing during dialogue.</figcaption></figure>
+</div></section>
+<section class="split-section" id="setup"><div><span class="section-code">Getting started</span><h2>Bring a film<br>and its subtitles.</h2></div><div><p><strong>You’ll need:</strong> Windows 10 or 11 (64-bit), VLC 3.x, FFmpeg, and a video with English subtitles. VLC and FFmpeg are free; the SubSign download is about 723 MB zipped.</p><ol><li>Buy SubSign through <a href="https://softdevbaker.gumroad.com/l/ofgtjy">Gumroad</a> or <a href="https://buy.stripe.com/cNi14p89l9oxdhHa569R601">Stripe</a>, then follow the download instructions.</li><li>Extract the ZIP and follow the included setup instructions for VLC and FFmpeg.</li><li>Choose your video and English subtitles: an <code>.srt</code> / <code>.vtt</code> file beside the film, or subtitles embedded in it.</li><li>Choose Hybrid, Video only or Entirely animated. Start with Simple matching, or try the beta BSL rules mode.</li><li>Play the film in VLC and the signing overlay follows its timing.</li></ol></div></section>
+<section class="split-section" id="limitations"><div><span class="section-code">Before you buy</span><h2>A prototype,<br>with work to do.</h2></div><div><p>I’m offering SubSign as an early learning guide for English-assisted signing. Please judge the demos and these limitations before buying:</p><ul class="feat"><li><strong>Not natural BSL yet.</strong> Default matching follows English order. Recorded clips cannot convey the full facial grammar, signing space, classifiers or directional verbs of BSL.</li><li><strong>Review is still needed.</strong> The animated signs and BSL rules have not yet been reviewed by Deaf BSL users. Some handshapes and movements are rough.</li><li><strong>Coverage is incomplete.</strong> Missing vocabulary and fast dialogue can cause signs to be skipped or dropped.</li><li><strong>Not an interpreter.</strong> SubSign does not replace a qualified BSL interpreter or authentic Deaf-led BSL media.</li></ul><p>I’m working towards better animation and handshapes, Deaf BSL review, grammar improvements and wider film vocabulary coverage.</p><p>For individual signs, practice plans and quizzes, try my <a href="Learn2Sign/">free Learn2Sign browser app</a>.</p></div></section>
+<section class="subsign-buy" aria-labelledby="buy-title"><span class="eyebrow">Get the prototype</span><h2 id="buy-title">Try SubSign for VLC.</h2><p>One product, two ways to buy. £1.20 one-off; any applicable tax and the final total are shown at checkout.</p><div class="actions"><a class="btn" href="https://softdevbaker.gumroad.com/l/ofgtjy">Buy on Gumroad</a><a class="btn alt" href="https://buy.stripe.com/cNi14p89l9oxdhHa569R601">Buy with Stripe</a></div><p class="note">Windows 10 / 11 · 64-bit · VLC 3.x + FFmpeg · English subtitles</p></section>
+<section class="subsign-credits" id="credits" aria-labelledby="credits-title"><h2 id="credits-title">Demo &amp; media credits</h2><p>Screenshots and videos use <a href="https://durian.blender.org/">Sintel</a>, © Blender Foundation, under <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. The excerpts have been combined with SubSign’s signing overlay and English subtitles.</p><p>Filmed signs are trimmed, retimed and cut out from their original backgrounds. Credits include Sign Monkey (<a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), Nathanael Farley / The BSL Parlour (<a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>), and the researchers listed below (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Illustrated animations were made for SubSign; BSL review is pending.</p>
+<details><summary>Full hybrid demo sign-clip credits and source links</summary><pre>Sign clips in the SubSign track for sintel-short.en.srt
+Clearance policy: Cleared. Clips are trimmed, re-timed and cut out from their background; they are otherwise unmodified.
+
+  13 clip(s)  SubSign        SubSign — SubSign complete-character animation v1; BSL review pending; latest-candidate
+   6 clip(s)  CC-BY          Sign Monkey — Sign Monkey — individually licensed BSL clip
+   4 clip(s)  CC-BY-4.0      Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss — BSL/DGS iconicity database (Ortega et al. 2025) — <a href="https://osf.io/vqdwu/">https://osf.io/vqdwu/</a>
+   4 clip(s)  CC0-1.0        Nathanael Farley — The BSL Parlour (Nathanael Farley)
+   3 clip(s)  SubSign        SubSign — SubSign complete-character animation v1; BSL review pending; pinned
+   3 clip(s)  SubSign        SubSign — SubSign complete-character animation v2; BSL review pending; pinned
+   2 clip(s)  CC-BY-4.0      Gerardo Ortega and Gary Morgan — BSL priming study signs (Ortega &amp; Morgan 2015), no mouthing — <a href="https://osf.io/w7j65/">https://osf.io/w7j65/</a>
+   1 clip(s)  SubSign        SubSign — SubSign complete-character animation v2; BSL review pending; latest-candidate
+
+Per clip:
+  almost — SubSign — SubSign
+  alone — SubSign — SubSign
+  blood — SubSign — SubSign
+  bring — SubSign — SubSign
+  can — CC0-1.0 — Nathanael Farley — <a href="https://vimeo.com/groups/thebslparlour/videos/108011227">https://vimeo.com/groups/thebslparlour/videos/108011227</a>
+  dangerous — SubSign — SubSign
+  dark — CC-BY — Sign Monkey — <a href="https://www.youtube.com/watch?v=B1bNWr-nyd4">https://www.youtube.com/watch?v=B1bNWr-nyd4</a>
+  done — SubSign — SubSign
+  dragon — SubSign — SubSign
+  family — CC-BY-4.0 — Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss — <a href="https://osf.io/vqdwu/">https://osf.io/vqdwu/</a>
+  fool — SubSign — SubSign
+  gate — SubSign — SubSign
+  have — CC-BY — Sign Monkey — <a href="https://www.youtube.com/watch?v=cxW77dwJ6ks">https://www.youtube.com/watch?v=cxW77dwJ6ks</a>
+  if — CC0-1.0 — Nathanael Farley — <a href="https://vimeo.com/groups/thebslparlour/videos/108011232">https://vimeo.com/groups/thebslparlour/videos/108011232</a>
+  innocent — SubSign — SubSign
+  keep — SubSign — SubSign
+  knife — CC-BY-4.0 — Gerardo Ortega and Gary Morgan — <a href="https://osf.io/w7j65/">https://osf.io/w7j65/</a>
+  land — CC-BY-4.0 — Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss — <a href="https://osf.io/vqdwu/">https://osf.io/vqdwu/</a>
+  look for — SubSign — SubSign
+  love — CC-BY-4.0 — Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss — <a href="https://osf.io/vqdwu/">https://osf.io/vqdwu/</a>
+  lucky — CC-BY-4.0 — Gerardo Ortega and Gary Morgan — <a href="https://osf.io/w7j65/">https://osf.io/w7j65/</a>
+  me — CC0-1.0 — Nathanael Farley — <a href="https://vimeo.com/groups/thebslparlour/videos/111861279">https://vimeo.com/groups/thebslparlour/videos/111861279</a>
+  much — SubSign — SubSign
+  past — CC-BY-4.0 — Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss — <a href="https://osf.io/vqdwu/">https://osf.io/vqdwu/</a>
+  remember — CC-BY — Sign Monkey — <a href="https://www.youtube.com/watch?v=SHQ21o0iY18">https://www.youtube.com/watch?v=SHQ21o0iY18</a>
+  search — SubSign — SubSign
+  shed — SubSign — SubSign
+  so — SubSign — SubSign
+  someone — SubSign — SubSign
+  spirit — SubSign — SubSign
+  still — SubSign — SubSign
+  thank you — CC-BY — Sign Monkey — <a href="https://www.youtube.com/watch?v=O0bXJHQZxZQ">https://www.youtube.com/watch?v=O0bXJHQZxZQ</a>
+  travel — SubSign — SubSign
+  us — CC-BY — Sign Monkey — <a href="https://www.youtube.com/watch?v=ozDt8K-1n0w">https://www.youtube.com/watch?v=ozDt8K-1n0w</a>
+  what — CC0-1.0 — Nathanael Farley — <a href="https://vimeo.com/groups/thebslparlour/videos/111861319">https://vimeo.com/groups/thebslparlour/videos/111861319</a>
+  you — CC-BY — Sign Monkey — <a href="https://www.youtube.com/watch?v=ppCBFvLeXr8">https://www.youtube.com/watch?v=ppCBFvLeXr8</a>
+</pre></details>
+<details><summary>Full animated demo sign-clip credits and source links</summary><pre>Sign clips in the SubSign track for sintel-short.en.srt
+Clearance policy: Cleared. Clips are trimmed, re-timed and cut out from their background; they are otherwise unmodified.
+
+  30 clip(s)  SubSign        SubSign — SubSign complete-character animation v1; BSL review pending; latest-candidate
+   4 clip(s)  SubSign        SubSign — SubSign complete-character animation v2; BSL review pending; pinned
+   3 clip(s)  SubSign        SubSign — SubSign complete-character animation v1; BSL review pending; pinned
+   2 clip(s)  SubSign        SubSign — SubSign complete-character animation v2; BSL review pending; latest-candidate
+   1 clip(s)  SubSign        SubSign — SubSign complete-character animation v1; BSL review pending; pending-owner-review
+
+Per clip:
+  almost — SubSign — SubSign
+  alone — SubSign — SubSign
+  blood — SubSign — SubSign
+  bring — SubSign — SubSign
+  can — SubSign — SubSign
+  dangerous — SubSign — SubSign
+  dark — SubSign — SubSign
+  done — SubSign — SubSign
+  dragon — SubSign — SubSign
+  family — SubSign — SubSign
+  flow — SubSign — SubSign
+  fool — SubSign — SubSign
+  gate — SubSign — SubSign
+  have — SubSign — SubSign
+  if — SubSign — SubSign
+  innocent — SubSign — SubSign
+  keep — SubSign — SubSign
+  knife — SubSign — SubSign
+  land — SubSign — SubSign
+  look for — SubSign — SubSign
+  love — SubSign — SubSign
+  lucky — SubSign — SubSign
+  me — SubSign — SubSign
+  much — SubSign — SubSign
+  not — SubSign — SubSign
+  past — SubSign — SubSign
+  ready — SubSign — SubSign
+  remember — SubSign — SubSign
+  search — SubSign — SubSign
+  shed — SubSign — SubSign
+  so — SubSign — SubSign
+  someone — SubSign — SubSign
+  spirit — SubSign — SubSign
+  still — SubSign — SubSign
+  thank you — SubSign — SubSign
+  travel — SubSign — SubSign
+  us — SubSign — SubSign
+  what — SubSign — SubSign
+  you — SubSign — SubSign
+  your — SubSign — SubSign
+</pre></details>
+</section></div></main>
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> Dbak91</span><a href="../services.html">Independent weekend services ↗</a></div><nav class="legal-links" aria-label="Site and legal links"><a href="../blog.html">Blog</a><a href="../privacy.html">Privacy</a><a href="../cookies.html#settings">Cookies &amp; storage</a><a href="../terms.html">Service information &amp; cancellation</a><a href="../accessibility.html">Accessibility</a></nav></footer>
+<script src="../assets/main.js?v=chat-polish-20261113e"></script>
+</body>
+</html>

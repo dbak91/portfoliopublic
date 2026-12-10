@@ -1,0 +1,22 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "CHAT_ENABLED": "false",
+    "WEB_SEARCH_ENABLED": "false",
+    "WEB_SEARCH_DAILY_LIMIT": "40",
+    "CHAT_ALLOWED_ORIGINS": "https://dbak91.co.uk,https://www.dbak91.co.uk,https://delightful-mushroom-0604f1010.6.azurestaticapps.net,https://localhost:7177,http://localhost:5229",
+    "AZURE_OPENAI_ENDPOINT": "https://YOUR-RESOURCE.openai.azure.com",
+    "AZURE_OPENAI_DEPLOYMENT": "gpt-4.1-mini",
+    "AZURE_OPENAI_API_KEY": "use-a-local-development-key-only",
+    "CONTACT_ENABLED": "false",
+    "CONTACT_ALLOWED_ORIGINS": "https://dbak91.co.uk,https://www.dbak91.co.uk,https://delightful-mushroom-0604f1010.6.azurestaticapps.net,https://localhost:7177,http://localhost:5229",
+    "ACS_EMAIL_ENDPOINT": "https://YOUR-RESOURCE.europe.communication.azure.com",
+    "CONTACT_SENDER": "DoNotReply@YOUR-MANAGED-DOMAIN.azurecomm.net",
+    "CONTACT_RECIPIENT": "hello@dbak91.co.uk",
+    "CLIENT_MESSAGE_ENABLED": "false",
+    "CLIENT_MESSAGE_APP_KEY": "at-least-32-random-characters-shared-with-the-app",
+    "CLIENT_MESSAGE_DAILY_RECIPIENTS": "200"
+  }
+}

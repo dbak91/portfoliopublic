@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ColourIdentifier: Android Colour Picker From Images | Dbak91</title>
+<meta name="description" content="ColourIdentifier is a free, offline Android app that finds the colour of any point or area in a photo or screenshot, with its name, hex and RGB values.">
+<link rel="canonical" href="https://dbak91.co.uk/projects/colouridentifier.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Dbak91">
+<meta property="og:title" content="ColourIdentifier: Android Colour Picker From Images | Dbak91">
+<meta property="og:description" content="ColourIdentifier is a free, offline Android app that finds the colour of any point or area in a photo or screenshot, with its name, hex and RGB values.">
+<meta property="og:url" content="https://dbak91.co.uk/projects/colouridentifier.html">
+<meta property="og:image" content="https://dbak91.co.uk/images/social/projects-colouridentifier.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="ColourIdentifier app naming a lime green colour picked from an image">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ColourIdentifier: Android Colour Picker From Images | Dbak91">
+<meta name="twitter:description" content="ColourIdentifier is a free, offline Android app that finds the colour of any point or area in a photo or screenshot, with its name, hex and RGB values.">
+<meta name="twitter:image" content="https://dbak91.co.uk/images/social/projects-colouridentifier.jpg">
+<meta name="twitter:image:alt" content="ColourIdentifier app naming a lime green colour picked from an image">
+<link rel="stylesheet" href="../assets/privacy.css">
+<script src="../assets/privacy-controls.js?v=dark-default-20261026"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dbak91.co.uk/projects/colouridentifier.html#app",
+      "name": "ColourIdentifier",
+      "description": "ColourIdentifier is a free, offline Android app that finds the colour of any point or area in a photo or screenshot, with its name, hex and RGB values.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android 7.0 or later",
+      "url": "https://dbak91.co.uk/projects/colouridentifier.html",
+      "downloadUrl": "https://github.com/dbak91/ColourIdentifier/releases/latest",
+      "softwareVersion": "1.0.0",
+      "codeRepository": "https://github.com/dbak91/ColourIdentifier",
+      "screenshot": "https://dbak91.co.uk/images/colouridentifier-screenshot.png",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      },
+      "author": {
+        "@id": "https://dbak91.co.uk/#developer"
+      }
+    }
+  ]
+}
+</script>
+<script>try{var requestedTheme=new URLSearchParams(location.search).get('theme');var savedTheme=DbakPrivacy.getItem('theme');var theme=requestedTheme==='dark'||requestedTheme==='light'?requestedTheme:savedTheme;if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css?v=site-polish-20261111">
+</head>
+<body class="project-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/" aria-label="Dbak91 home"><img class="brand-logo" src="../logo-header.png" alt="" width="48" height="48" decoding="async">Dbak91</a>
+<nav aria-label="Main"><ul>
+<li><a href="/">Home</a></li>
+<li class="nav-work-desktop"><a href="/#projects">Work</a></li>
+<li><a href="../services.html">Services</a></li>
+<li><a href="../cv.html">CV</a></li>
+<li><a href="../personal.html">About</a></li>
+<li><a href="/#contact">Contact</a></li>
+<li><a href="../ai-playground.html">AI Playground</a></li>
+</ul></nav>
+<button class="theme-toggle" type="button" aria-pressed="false">☾ <span>Dark mode</span></button>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> / ColourIdentifier</p>
+<section class="page-intro"><span class="eyebrow">Independent project / Android app / Released</span><h1>ColourIdentifier</h1><p class="lead">Need the exact colour from a photo or screenshot on your phone? ColourIdentifier is a free Android app that shows the colour of any point or area in an image, with a plain-English name and its CSS hex and RGB values.</p>
+<div class="actions"><a class="btn" href="https://github.com/dbak91/ColourIdentifier">Explore the source <span aria-hidden="true">↗</span></a><a class="btn alt" href="/#projects">All projects</a></div></section>
+<section class="split-section"><div><span class="section-code">01 / The problem</span><h2>Name that colour.<br>Copy its code.</h2></div><div><p>Matching a colour you have seen in a photo, logo or app screenshot usually means guessing, or moving the image to a computer and opening an editor. ColourIdentifier does it on the phone: open the image, tap the spot and read the result.</p><p><strong>Who it helps:</strong> anyone matching paint, clothing or brand colours from a picture, and designers or developers who need the hex code of a colour in a screenshot.</p></div></section>
+<section class="split-section"><div><span class="section-code">02 / Implementation</span><h2>What it does.</h2></div><div><ul class="feat"><li>Import a photo or screenshot through Android’s file picker, or take a new photo</li><li>Tap to sample one pixel, or turn on Rectangle mode and drag to average an area</li><li>Shows a colour swatch, the nearest CSS colour name (such as Light Sky Blue), the hex code and <code>rgb()</code> value</li><li>Copy either value to the clipboard</li><li>Works offline: images are processed on the device and no network permission is needed</li></ul><h3>Tech stack</h3><ul class="tags"><li><img class="tag-logo" src="../images/stack/csharp.svg" alt="" width="16" height="16" decoding="async">C#</li><li><img class="tag-logo" src="../images/stack/dotnet.svg" alt="" width="16" height="16" decoding="async">.NET 10</li><li><img class="tag-logo" src="../images/stack/dotnet.svg" alt="" width="16" height="16" decoding="async">.NET MAUI</li><li><img class="tag-logo" src="../images/stack/android.svg" alt="" width="16" height="16" decoding="async">Android</li></ul><p class="credit">Tech logos from <a href="https://github.com/devicons/devicon">Devicon</a> (MIT). The Android robot is reproduced from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Android is a trademark of Google LLC.</p></div></section>
+<section class="split-section"><div><span class="section-code">03 / In use</span><h2>The application.</h2></div><ul class="shots"><li><figure><picture><source srcset="../images/colouridentifier-screenshot.webp" type="image/webp"><img src="../images/colouridentifier-screenshot.png" alt="ColourIdentifier Android app showing a sampled lime green colour with its CSS hex and RGB values" width="864" height="1703" loading="lazy"></picture></figure></li></ul></section>
+<section class="split-section"><div><span class="section-code">04 / Getting started</span><h2>Install and<br>pick a colour.</h2></div><div><ol><li>Download the APK from the <a href="https://github.com/dbak91/ColourIdentifier/releases/latest">latest ColourIdentifier release on GitHub</a>. It is sideloaded, not distributed through Google Play, and needs Android 7.0 or later on an ARM64 device.</li><li>Open the APK on your phone and allow installs from that source if prompted.</li><li>Tap <strong>Import image</strong> or <strong>Take photo</strong>, then tap the image or drag a rectangle to read the colour.</li></ol><details class="info info--block"><summary><span>Limitations: names are the nearest CSS colour, not a calibrated reading.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>Large images are reduced to at most 2,048 pixels per side before sampling. Colour names are the nearest match from 139 CSS named colours, not a calibrated colour measurement. Selections are not saved between sessions.</p></details></div></section>
+<p>Need an Android tool built around your own problem? I build <a href="../services.html#android-apps">custom sideloaded Android apps from £300</a>.</p>
+<p><a href="/">&larr; Home</a> · <a href="https://github.com/dbak91/ColourIdentifier">GitHub repo</a></p>
+</div></main>
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> Dbak91</span><a href="../services.html">Independent weekend services ↗</a></div><nav class="legal-links" aria-label="Site and legal links"><a href="../blog.html">Blog</a><a href="../privacy.html">Privacy</a><a href="../cookies.html#settings">Cookies &amp; storage</a><a href="../terms.html">Service information &amp; cancellation</a><a href="../accessibility.html">Accessibility</a></nav></footer>
+<script src="../assets/main.js?v=chat-polish-20261113e"></script>
+</body>
+</html>

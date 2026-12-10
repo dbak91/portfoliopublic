@@ -1,0 +1,13 @@
+/* Blog index: a pinned article above the latest articles (built by scripts/prerender-blog.cjs). */
+.blog-group+.blog-group{padding-top:0}
+.blog-group-title{display:flex;align-items:center;gap:.45rem;margin:0 0 1rem;font:700 .8rem/1.6 var(--mono);letter-spacing:.09em;text-transform:uppercase;color:var(--muted)}
+.blog-group-title svg{flex:none;width:1.05rem;height:1.05rem}
+.blog-group-title.is-pinned{color:var(--accent)}
+.blog-group .card h3{font-size:clamp(1.35rem,2.4vw,1.75rem)}
+.card.pinned-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:1.5rem clamp(1.5rem,4vw,3rem);align-items:center;border:2px solid var(--accent)}
+.pinned-copy{min-width:0}
+.pinned-copy>:last-child{margin-bottom:0}
+.blog-group .pinned-card h3{font-size:clamp(1.6rem,3.2vw,2.4rem)}
+.pinned-media,.pinned-media img{display:block;width:100%;height:auto}
+.pinned-media img{border:1px solid var(--border)}
+@media (max-width:44rem){.card.pinned-card{grid-template-columns:minmax(0,1fr)}}

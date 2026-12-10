@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Playground: An Azure-Hosted AI Chat Demo | Dbak91</title>
+<meta name="description" content="Try the Dbak91 AI chat, which can search the web. Messages are processed by Microsoft Azure and may be processed outside the UK.">
+<link rel="canonical" href="https://dbak91.co.uk/ai-playground.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Dbak91">
+<meta property="og:title" content="AI Playground: An Azure-Hosted AI Chat Demo | Dbak91">
+<meta property="og:description" content="Try a public AI chat hosted on Microsoft Azure. Do not submit private information.">
+<meta property="og:url" content="https://dbak91.co.uk/ai-playground.html">
+<meta property="og:image" content="https://dbak91.co.uk/images/social/ai-playground.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="Dbak91 preview showing the page: Try the AI chat demo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Dbak91 preview showing the page: Try the AI chat demo">
+<meta name="twitter:title" content="AI Playground: An Azure-Hosted AI Chat Demo | Dbak91">
+<meta name="twitter:description" content="Try an Azure-hosted AI chat. Messages may be processed outside the UK.">
+<meta name="twitter:image" content="https://dbak91.co.uk/images/social/ai-playground.jpg">
+<link rel="stylesheet" href="assets/privacy.css">
+<script src="assets/privacy-controls.js?v=dark-default-20261026"></script>
+<script>try{var requestedTheme=new URLSearchParams(location.search).get('theme');var savedTheme=DbakPrivacy.getItem('theme');var theme=requestedTheme==='dark'||requestedTheme==='light'?requestedTheme:savedTheme;if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+<link rel="stylesheet" href="assets/style.css?v=typing-indicator-20261112">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/" aria-label="Dbak91 home"><img class="brand-logo" src="logo-header.png" alt="" width="48" height="48" decoding="async">Dbak91</a>
+<nav aria-label="Main"><ul>
+<li><a href="/">Home</a></li>
+<li class="nav-work-desktop"><a href="/#projects">Work</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="cv.html">CV</a></li>
+<li><a href="personal.html">About</a></li>
+<li><a href="/#contact">Contact</a></li>
+<li><a href="ai-playground.html" aria-current="page">AI Playground</a></li>
+</ul></nav>
+<button class="theme-toggle" type="button" aria-pressed="false">☾ <span>Dark mode</span></button>
+</div></header>
+<main id="main"><div class="wrap">
+<section class="page-intro"><span class="eyebrow">Experiment / AI chat</span>
+<h1>AI Playground.</h1>
+<p class="lead">A small public chat running on Azure AI. Ask it something, then double-check anything important.</p>
+<p class="status-line"><span class="status-dot" aria-hidden="true"></span><span>Don’t share private information. Messages go to Microsoft Azure and may be processed outside the UK. The AI can search the web.</span></p>
+</section>
+<section class="playground-layout" aria-labelledby="chat-title">
+<div class="playground-chat win win--term">
+<div class="win-bar"><span>dbak91@weekend: ~/ai-playground</span><span id="playground-status">Online / Azure AI</span></div>
+<h2 id="chat-title" class="sr-only">Ask a question</h2>
+<p class="playground-cmd" aria-hidden="true"><span class="p">$</span>dbak91 chat</p>
+<div class="playground-transcript" id="playground-transcript" aria-label="Chat transcript" aria-live="polite">
+<div class="playground-message"><span class="status-label">Dbak91 / AI</span><p><span class="sr-only">Hi! Ask a general question. Please do not share private information here.</span><span data-typing-effect aria-hidden="true">Hi! Ask a general question. Please do not share private information here.</span></p></div>
+<div class="playground-cursor-line"><span class="p" aria-hidden="true">$</span><span class="term-wrap"><input id="playground-term" class="term-input" type="text" maxlength="1000" autocomplete="off" autocapitalize="sentences" spellcheck="false" placeholder=" " enterkeyhint="send" form="playground-form" aria-label="Type your message here and press Enter to send" disabled><span class="caret" aria-hidden="true"></span></span></div>
+</div>
+<form class="playground-form" id="playground-form"><noscript><p>JavaScript is required for chat. Nothing can be submitted while it is disabled.</p></noscript>
+<label for="playground-prompt">Your message</label>
+<textarea id="playground-prompt" rows="3" maxlength="1000" required enterkeyhint="send" placeholder="Ask a short question"></textarea>
+<div class="playground-controls"><span><span id="playground-count">0</span>/1,000 · Five questions per session</span><button class="btn" type="submit" disabled>Send to AI <span aria-hidden="true">→</span></button></div>
+<p class="playground-feedback" id="playground-feedback" role="status" aria-live="polite">Your text is sent to Azure only when you choose Send to AI.</p>
+</form>
+</div>
+<aside class="playground-aside" aria-labelledby="limits-title"><span class="section-code">02 / Before you send</span><h2 id="limits-title">The short version.</h2>
+<ul class="info-list">
+<li><details class="info"><summary><span>Your messages go to Microsoft Azure.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>Each question sends your message, plus the earlier messages in this session, to an Azure Function and a Microsoft-hosted model.</p></details></li>
+<li><details class="info"><summary><span>They may be processed outside the UK.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>The model deployment supports global processing, so a UK South deployment does not mean UK-only inference.</p></details></li>
+<li><details class="info"><summary><span>It may search the web.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>For questions about companies, specialist claims or current facts, the AI can run a web search through Microsoft’s Grounding with Bing service. It writes a short query itself and shows its sources underneath. Microsoft says these queries leave Azure’s compliance boundary and are handled under separate Bing terms.</p></details></li>
+<li><details class="info"><summary><span>Flagged content can be kept.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>Microsoft may retain flagged prompts and responses for abuse monitoring and human review, separately from this site.</p></details></li>
+<li><details class="info"><summary><span>This site doesn’t store your chat.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>The conversation stays in this browser tab until you leave or reload. This site does not store a chat transcript.</p></details></li>
+<li><details class="info"><summary><span>Keep it general.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>Do not enter personal, client, confidential or sensitive information, since anything you type could end up in a search query. For a project enquiry, <a href="/#contact">contact me by email</a> instead.</p></details></li>
+<li><details class="info"><summary><span>Answers can be wrong.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>Replies are AI-generated and can be wrong or out of date. Check anything important before you rely on it.</p></details></li>
+</ul>
+<a class="text-link" href="privacy.html">Read how chat data is handled <span aria-hidden="true">↗</span></a>
+</aside>
+</section>
+</div></main>
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> Dbak91</span><a href="/">Back to home ↗</a></div><nav class="legal-links" aria-label="Site and legal links"><a href="blog.html">Blog</a><a href="privacy.html">Privacy</a><a href="cookies.html#settings">Cookies &amp; storage</a><a href="terms.html">Service information &amp; cancellation</a><a href="accessibility.html">Accessibility</a></nav></footer>
+<script src="assets/main.js?v=typing-indicator-20261112"></script>
+</body>
+</html>

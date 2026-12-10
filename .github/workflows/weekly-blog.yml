@@ -1,0 +1,93 @@
+name: Daily blog post
+
+# Every day at 09:00 UK time, writes one short post with the gpt-4.1-mini deployment
+# that the AI Playground Function app uses, checks it against the SEO gate, commits it to
+# blog-content/ and redeploys the site. The voice and rules are in
+# scripts/weekly-blog/prompt.md and the topic queue in scripts/weekly-blog/topics.json.
+# Run it by hand from the Actions tab to post straight away.
+on:
+  schedule:
+    # Cron is UTC: 08:00 is 09:00 BST and 09:00 is 09:00 GMT. The schedule check lets
+    # only one of them post each day.
+    - cron: "0 8 * * *"
+    - cron: "0 9 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: weekly-blog
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: write
+      id-token: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # build_seo.py reads git history for sitemap lastmod
+
+      - name: Check it is 09:00 in London
+        id: when
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+            node scripts/weekly-blog-post.cjs --check-schedule >> "$GITHUB_OUTPUT"
+          else
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          fi
+          cat "$GITHUB_OUTPUT"
+
+      - name: Sign in to Azure
+        if: steps.when.outputs.due == 'true'
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_FUNCTION_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Read the model settings from the Function app
+        if: steps.when.outputs.due == 'true'
+        run: |
+          az functionapp config appsettings list \
+            --name dbak91-ai-playground \
+            --resource-group IntelliHResource \
+            --query "[?name=='AZURE_OPENAI_ENDPOINT' || name=='AZURE_OPENAI_DEPLOYMENT' || name=='AZURE_OPENAI_API_KEY']" \
+            --output json --only-show-errors |
+          node -e '
+            const rows = JSON.parse(require("fs").readFileSync(0, "utf8"));
+            const lines = [];
+            for (const { name, value } of rows) {
+              if (name === "AZURE_OPENAI_API_KEY") console.log(`::add-mask::${value}`);
+              lines.push(`${name}=${value}`);
+            }
+            if (lines.length !== 3) { console.error("The Function app is missing a model setting."); process.exit(1); }
+            require("fs").appendFileSync(process.env.GITHUB_ENV, lines.join("\n") + "\n");
+          '
+
+      - name: Write the post
+        if: steps.when.outputs.due == 'true'
+        run: node scripts/weekly-blog-post.cjs
+
+      - name: Check the site still builds (SEO gate)
+        if: steps.when.outputs.due == 'true'
+        run: |
+          python3 scripts/stage_site.py
+          node scripts/prerender-blog.cjs
+          python3 scripts/build_seo.py
+          python3 scripts/check_seo.py
+
+      - name: Commit the post and redeploy
+        if: steps.when.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add blog-content
+          if git diff --cached --quiet; then echo "No new post."; exit 0; fi
+          git config user.name "weekly-blog"
+          git config user.email "weekly-blog@users.noreply.github.com"
+          git commit -m "Add weekly blog post: $(git diff --cached --name-only | head -1 | xargs basename -s .json)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run azure-static-web-apps-delightful-mushroom-0604f1010.yml --ref main

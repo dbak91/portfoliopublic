@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GitHubDownloadNotifier: Release Download Alerts | Dbak91</title>
+<meta name="description" content="GitHubDownloadNotifier is a free Android app that checks your GitHub release download counts on a schedule and notifies you of new downloads and releases.">
+<link rel="canonical" href="https://dbak91.co.uk/projects/githubdownloadnotifier.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:site_name" content="Dbak91">
+<meta property="og:title" content="GitHubDownloadNotifier: Release Download Alerts | Dbak91">
+<meta property="og:description" content="GitHubDownloadNotifier is a free Android app that checks your GitHub release download counts on a schedule and notifies you of new downloads and releases.">
+<meta property="og:url" content="https://dbak91.co.uk/projects/githubdownloadnotifier.html">
+<meta property="og:image" content="https://dbak91.co.uk/images/social/projects-githubdownloadnotifier.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:image:alt" content="GitHubDownloadNotifier repository list and watcher settings">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GitHubDownloadNotifier: Release Download Alerts | Dbak91">
+<meta name="twitter:description" content="GitHubDownloadNotifier is a free Android app that checks your GitHub release download counts on a schedule and notifies you of new downloads and releases.">
+<meta name="twitter:image" content="https://dbak91.co.uk/images/social/projects-githubdownloadnotifier.jpg">
+<meta name="twitter:image:alt" content="GitHubDownloadNotifier repository list and watcher settings">
+<link rel="stylesheet" href="../assets/privacy.css">
+<script src="../assets/privacy-controls.js?v=dark-default-20261026"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dbak91.co.uk/projects/githubdownloadnotifier.html#app",
+      "name": "GitHubDownloadNotifier",
+      "description": "GitHubDownloadNotifier is a free Android app that checks your GitHub release download counts on a schedule and notifies you of new downloads and releases.",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "Android",
+      "url": "https://dbak91.co.uk/projects/githubdownloadnotifier.html",
+      "downloadUrl": "https://github.com/dbak91/GitHubDownloadNotifier/releases/latest",
+      "codeRepository": "https://github.com/dbak91/GitHubDownloadNotifier",
+      "screenshot": "https://dbak91.co.uk/images/githubdownloadnotifier.png",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "GBP"
+      },
+      "author": {
+        "@id": "https://dbak91.co.uk/#developer"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dbak91.co.uk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "GitHubDownloadNotifier",
+          "item": "https://dbak91.co.uk/projects/githubdownloadnotifier.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script>try{var requestedTheme=new URLSearchParams(location.search).get('theme');var savedTheme=DbakPrivacy.getItem('theme');var theme=requestedTheme==='dark'||requestedTheme==='light'?requestedTheme:savedTheme;if(theme==='dark'||theme==='light')document.documentElement.dataset.theme=theme;}catch(e){}</script>
+<link rel="stylesheet" href="../assets/style.css?v=site-polish-20261111">
+</head>
+<body class="project-page">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/" aria-label="Dbak91 home"><img class="brand-logo" src="../logo-header.png" alt="" width="48" height="48" decoding="async">Dbak91</a>
+<nav aria-label="Main"><ul>
+<li><a href="/">Home</a></li>
+<li class="nav-work-desktop"><a href="/#projects">Work</a></li>
+<li><a href="../services.html">Services</a></li>
+<li><a href="../cv.html">CV</a></li>
+<li><a href="../personal.html">About</a></li>
+<li><a href="/#contact">Contact</a></li>
+<li><a href="../ai-playground.html">AI Playground</a></li>
+</ul></nav>
+<button class="theme-toggle" type="button" aria-pressed="false">☾ <span>Dark mode</span></button>
+</div></header>
+<main id="main"><div class="wrap">
+<p class="crumbs"><a href="/">Home</a> / GitHubDownloadNotifier</p>
+<section class="page-intro"><span class="eyebrow">Independent project / Android app / Open source</span><h1>GitHub<wbr>Download<wbr>Notifier</h1><p class="lead">Want to know when someone downloads your GitHub release without refreshing the page? GitHubDownloadNotifier is a free Android app that checks release download counts and new releases on a schedule you set, and sends a notification when they change.</p>
+<div class="actions"><a class="btn" href="https://github.com/dbak91/GitHubDownloadNotifier">Explore the source <span aria-hidden="true">↗</span></a><a class="btn alt" href="/#projects">All projects</a></div></section>
+<section class="split-section"><div><span class="section-code">01 / The problem</span><h2>Less checking.<br>More building.</h2></div><div><p>Checking release-asset download counts manually is tedious, and polling too often risks exhausting GitHub API rate limits.</p><p>GitHubDownloadNotifier checks on a schedule you control and notifies you of changing download counts and new releases.</p><p><strong>Who it helps:</strong> developers who publish apps or tools as GitHub release assets and want to follow downloads of several repositories from their phone.</p></div></section>
+<section class="split-section"><div><span class="section-code">02 / Implementation</span><h2>What it does.</h2></div><div><ul class="feat"><li>Tracks release-asset download counts</li><li>Detects new releases</li><li>Configurable check intervals and schedules</li><li>Request budget calculator to stay within GitHub API limits</li><li>Logging of background checks</li><li>Background checks via Android WorkManager</li><li>Includes a unit test project</li></ul><h3>Tech stack</h3><ul class="tags"><li><img class="tag-logo" src="../images/stack/csharp.svg" alt="" width="16" height="16" decoding="async">C#</li><li><img class="tag-logo" src="../images/stack/dotnet.svg" alt="" width="16" height="16" decoding="async">.NET 10</li><li><img class="tag-logo" src="../images/stack/android.svg" alt="" width="16" height="16" decoding="async">Android</li><li>WorkManager</li><li><img class="tag-logo tag-logo--mono" src="../images/stack/github.svg" alt="" width="16" height="16" decoding="async">GitHub API</li></ul><p class="credit">Tech logos from <a href="https://github.com/devicons/devicon">Devicon</a> (MIT). The Android robot is reproduced from work created and shared by Google and used according to terms described in the <a href="https://creativecommons.org/licenses/by/3.0/">Creative Commons 3.0 Attribution License</a>. Android is a trademark of Google LLC.</p></div></section>
+<section class="split-section"><div><span class="section-code">03 / In use</span><h2>The application.</h2></div><ul class="shots"><li><figure><picture><source srcset="../images/githubdownloadnotifier.webp" type="image/webp"><img src="../images/githubdownloadnotifier.png" alt="Screenshot of the GitHubDownloadNotifier Android app" width="864" height="1920" loading="lazy"></picture></figure></li><li><figure><img src="../images/githubdownloadnotifier-2.png" alt="Screenshot of the GitHubDownloadNotifier Android app (settings)" width="1080" height="493" loading="lazy"></figure></li><li><figure><img src="../images/githubdownloadnotifier-3.png" alt="Screenshot of the GitHubDownloadNotifier Android app" width="864" height="1920" loading="lazy"></figure></li></ul></section>
+<section class="split-section"><div><span class="section-code">04 / Getting started</span><h2>Add a repository.<br>Pick a schedule.</h2></div><div><ol><li>Download the APK from the <a href="https://github.com/dbak91/GitHubDownloadNotifier/releases/latest">latest GitHubDownloadNotifier release on GitHub</a> and install it. It is sideloaded, not distributed through Google Play.</li><li>Add a repository by owner and name, enable its download watcher and choose how often to check: every 15 or 30 minutes, hourly, every 12 hours, daily or a custom interval.</li><li>Choose whether to count all releases or only the latest, and whether to be notified on every check or only when downloads increase.</li><li>Optionally enable the release watcher and CSV logging, then save. On Android 13 and later the app asks for notification permission.</li></ol><details class="info info--block"><summary><span>Limitations: GitHub rate limits and Android battery saving apply.</span><span class="info-i" aria-hidden="true">i</span><span class="sr-only">, more detail</span></summary><p>The app uses unauthenticated GitHub API requests, so GitHub’s rate limits apply. It will not save a configuration that could exceed 100 requests in any hour, and <strong>All releases</strong> counts up to the latest 100 releases. Android may delay background checks to save battery.</p></details></div></section>
+<p>Need an Android tool built around your own problem? I build <a href="../services.html#android-apps">custom sideloaded Android apps from £300</a>.</p>
+<p><a href="/">&larr; Home</a> · <a href="https://github.com/dbak91/GitHubDownloadNotifier">GitHub repo</a></p>
+</div></main>
+<footer><div class="wrap"><span>&copy; <span id="year">2026</span> Dbak91</span><a href="../services.html">Independent weekend services ↗</a></div><nav class="legal-links" aria-label="Site and legal links"><a href="../blog.html">Blog</a><a href="../privacy.html">Privacy</a><a href="../cookies.html#settings">Cookies &amp; storage</a><a href="../terms.html">Service information &amp; cancellation</a><a href="../accessibility.html">Accessibility</a></nav></footer>
+<script src="../assets/main.js?v=chat-polish-20261113e"></script>
+</body>
+</html>

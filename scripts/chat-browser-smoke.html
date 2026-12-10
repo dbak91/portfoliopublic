@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Chat browser smoke test</title>
+<div id="playground-status"></div>
+<div id="playground-transcript"></div>
+<form id="playground-form">
+  <textarea id="playground-prompt" required maxlength="1000"></textarea>
+  <button type="submit">Send</button>
+</form>
+<span id="playground-count"></span>
+<div id="playground-feedback"></div>
+<pre id="result">Waiting</pre>
+<script>
+  const payloads = [];
+  window.fetch = async (url, options) => {
+    if (url !== 'https://dbak91-ai-playground.azurewebsites.net/api/chat') throw Error('Wrong endpoint');
+    payloads.push(JSON.parse(options.body).messages);
+    const answer = payloads.length === 1 ? 'x'.repeat(1200) : 'ok';
+    const event = `data: ${JSON.stringify({ choices: [{ delta: { content: answer } }] })}\n\ndata: [DONE]\n\n`;
+    return {
+      ok: true,
+      body: new ReadableStream({ start(controller) {
+        controller.enqueue(new TextEncoder().encode(event));
+        controller.close();
+      } })
+    };
+  };
+</script>
+<script src="../assets/main.js"></script>
+<script>
+  window.addEventListener('load', async () => {
+    const result = document.getElementById('result');
+    const form = document.getElementById('playground-form');
+    const prompt = document.getElementById('playground-prompt');
+    const status = document.getElementById('playground-status');
+    try {
+      for (let turn = 1; turn <= 6; turn++) {
+        prompt.value = turn === 1 ? '<img src=x onerror=alert(1)>' : `Question ${turn}`;
+        form.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true }));
+        for (let attempt = 0; attempt < 100 && status.textContent === 'Thinking / Streaming'; attempt++) {
+          await new Promise(resolve => setTimeout(resolve, 10));
+        }
+      }
+      if (payloads.length !== 5) throw Error(`Expected 5 requests, got ${payloads.length}`);
+      if (payloads.map(messages => messages.length).join(',') !== '1,3,5,7,9') throw Error('Incorrect history size');
+      if (payloads[1][1].content.length !== 1000) throw Error('Assistant history was not bounded');
+      if (document.getElementById('playground-transcript').querySelector('img')) throw Error('User content became HTML');
+      if (!prompt.disabled) throw Error('Session did not stop after five turns');
+      result.textContent = 'PASS: bounded streaming, history, and text-only rendering';
+    } catch (error) {
+      result.textContent = `FAIL: ${error.message}`;
+    }
+  });
+</script>
+</html>

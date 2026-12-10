@@ -1,0 +1,6 @@
+# Crawlers may read every public page. Demo and draft pages carry noindex
+# directives, so they must stay crawlable for search engines to see them.
+User-agent: *
+Allow: /
+
+Sitemap: https://dbak91.co.uk/sitemap.xml
