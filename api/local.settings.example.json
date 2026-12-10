@@ -17,6 +17,10 @@
     "CONTACT_RECIPIENT": "hello@dbak91.co.uk",
     "CLIENT_MESSAGE_ENABLED": "false",
     "CLIENT_MESSAGE_APP_KEY": "at-least-32-random-characters-shared-with-the-app",
-    "CLIENT_MESSAGE_DAILY_RECIPIENTS": "200"
+    "CLIENT_MESSAGE_DAILY_RECIPIENTS": "200",
+    "BLOG_PR_ENABLED": "false",
+    "BLOG_OPENAI_DEPLOYMENT": "gpt-5.5",
+    "GITHUB_BLOG_REPO": "dbak91/portfoliopublic",
+    "GITHUB_BLOG_TOKEN": "fine-grained-pat-with-contents-and-pull-requests-write"
   }
 }
