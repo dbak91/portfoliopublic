@@ -20,18 +20,17 @@ ROOT = Path(__file__).resolve().parent.parent
 DEFAULT_OUTPUT = ROOT / "projects" / "Learn2Sign"
 DEFAULT_SOURCE = ROOT.parent / "Learn2Sign"
 
-# Cleared single-sign and short-phrase clips (the same set SubSign counts as cleared
-# filmed video). licensed-signs and bsl-corpus-clips are per-video CC BY YouTube
-# recordings, trimmed and re-encoded at 360p, with licence evidence recorded in
-# their *-provenance.json files. The long-form licensed-recordings and the BSL
-# Corpus lexical-elicitation pack stay in the APK only.
+# Cleared single-sign and short-phrase clips. licensed-signs holds per-video CC BY
+# single-sign/single-phrase YouTube recordings with licence evidence recorded in
+# its *-provenance.json file. Subtitle-timed clips from longer recordings
+# (bsl-corpus-clips.json), long-form licensed-recordings.json, and the BSL Corpus
+# lexical-elicitation pack stay excluded pending manual sign-boundary review.
 WEB_MANIFESTS = (
     "sign-monkey.json",
     "open-pack.json",
     "osf-iconicity.json",
     "osf-priming.json",
     "licensed-signs.json",
-    "bsl-corpus-clips.json",
 )
 ALLOWED_LICENCES = {
     "CC-BY",
@@ -233,7 +232,11 @@ def build(source: Path, output: Path) -> None:
     write_json(output / "data" / "clearance-report.json", {
         "policy": "Commercially cleared sources only; pending/candidate sources are excluded.",
         "manifests": list(WEB_MANIFESTS),
-        "excludedCandidateSources": ["bsldict-pilot.json", "subsign-gaps.json (unaudited)"],
+        "excludedCandidateSources": [
+            "bsldict-pilot.json",
+            "subsign-gaps.json (unaudited)",
+            "bsl-corpus-clips.json (unverified subtitle-timed clips)",
+        ],
         "wordVideos": len(words),
         "letters": len(basics["letters"]),
         "numbers": len(basics["numbers"]),

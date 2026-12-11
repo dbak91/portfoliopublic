@@ -216,20 +216,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "6th form",
-    "Media": "bsl/corpus-clips/cc_m5lgxhmifb4_002740_003590_6th_form.mp4",
-    "Poster": "bsl/corpus-clips/cc_m5lgxhmifb4_002740_003590_6th_form.webp",
-    "Source": "Ada C Shorts — Welsh School Years in BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "Ada C Shorts",
-    "SourceUrl": "https://www.youtube.com/watch?v=M5LgXHMIfB4",
-    "VariantId": "cc-M5LgXHMIfB4-002740_003590",
-    "Clearance": null,
-    "Aliases": [
-      "sixth form"
-    ]
-  },
-  {
     "Gloss": "70",
     "Media": "bsl/sign-monkey/sm_tesudzhhr1y_01ef4b.mp4",
     "Poster": "bsl/sign-monkey/sm_tesudzhhr1y_01ef4b.webp",
@@ -264,30 +250,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=zj5qPQe-dE0",
     "VariantId": "sign-monkey-zj5qPQe-dE0",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "a local authority primary school",
-    "Media": "bsl/corpus-clips/cc_azxwiwrn2sa_000645_000995_a_local_authority_primary_school.mp4",
-    "Poster": "bsl/corpus-clips/cc_azxwiwrn2sa_000645_000995_a_local_authority_primary_school.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [6.45s–9.95s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=azXWIwrN2sA",
-    "VariantId": "cc-azXWIwrN2sA-000645_000995",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "a local authority secondary school",
-    "Media": "bsl/corpus-clips/cc_azxwiwrn2sa_001035_001510_a_local_authority_secondary_school.mp4",
-    "Poster": "bsl/corpus-clips/cc_azxwiwrn2sa_001035_001510_a_local_authority_secondary_school.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [10.35s–15.10s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=azXWIwrN2sA",
-    "VariantId": "cc-azXWIwrN2sA-001035_001510",
     "Clearance": null,
     "Aliases": []
   },
@@ -340,18 +302,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "accessibility",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_000340_000425_accessibility.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_000340_000425_accessibility.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [3.40s–4.25s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-000340_000425",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "account",
     "Media": "bsl/open/open_account.mp4",
     "Poster": "bsl/open/open_account.webp",
@@ -360,18 +310,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/98623083",
     "VariantId": "parlour-98623083",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "across",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_020670_020795_across.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_020670_020795_across.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [206.70s–207.95s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-020670_020795",
     "Clearance": null,
     "Aliases": []
   },
@@ -532,18 +470,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "against",
-    "Media": "bsl/corpus-clips/cc_z6zatdyaxa0_008825_008895_against.mp4",
-    "Poster": "bsl/corpus-clips/cc_z6zatdyaxa0_008825_008895_against.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [88.25s–88.95s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=z6ZaTdyAxa0",
-    "VariantId": "cc-z6ZaTdyAxa0-008825_008895",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "age",
     "Media": "bsl/open/open_age.mp4",
     "Poster": "bsl/open/open_age.webp",
@@ -600,18 +526,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/121547104",
     "VariantId": "parlour-121547104",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "all devices have an option to change the colour of text and background",
-    "Media": "bsl/corpus-clips/cc_whrutjdlipi_000690_001065_all_devices_have_an_option_to_change_the_colour_.mp4",
-    "Poster": "bsl/corpus-clips/cc_whrutjdlipi_000690_001065_all_devices_have_an_option_to_change_the_colour_.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [6.90s–10.65s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=WHrutJdliPI",
-    "VariantId": "cc-WHrutJdliPI-000690_001065",
     "Clearance": null,
     "Aliases": []
   },
@@ -679,18 +593,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "always",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_011310_011405_always.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_011310_011405_always.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [113.10s–114.05s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-011310_011405",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "amazed",
     "Media": "bsl/osf-priming/osfp_amazed.mp4",
     "Poster": "bsl/osf-priming/osfp_amazed.webp",
@@ -735,30 +637,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-amsterdam",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "an independent primary school",
-    "Media": "bsl/corpus-clips/cc_azxwiwrn2sa_001555_001780_an_independent_primary_school.mp4",
-    "Poster": "bsl/corpus-clips/cc_azxwiwrn2sa_001555_001780_an_independent_primary_school.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [15.55s–17.80s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=azXWIwrN2sA",
-    "VariantId": "cc-azXWIwrN2sA-001555_001780",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "an independent secondary school",
-    "Media": "bsl/corpus-clips/cc_azxwiwrn2sa_001815_001965_an_independent_secondary_school.mp4",
-    "Poster": "bsl/corpus-clips/cc_azxwiwrn2sa_001815_001965_an_independent_secondary_school.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [18.15s–19.65s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=azXWIwrN2sA",
-    "VariantId": "cc-azXWIwrN2sA-001815_001965",
     "Clearance": null,
     "Aliases": []
   },
@@ -847,18 +725,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "another",
-    "Media": "bsl/corpus-clips/cc_z6zatdyaxa0_007910_007965_another.mp4",
-    "Poster": "bsl/corpus-clips/cc_z6zatdyaxa0_007910_007965_another.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [79.10s–79.65s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=z6ZaTdyAxa0",
-    "VariantId": "cc-z6ZaTdyAxa0-007910_007965",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "answer",
     "Media": "bsl/sign-monkey/sm_weyal3zlcys_9edbb8.mp4",
     "Poster": "bsl/sign-monkey/sm_weyal3zlcys_9edbb8.webp",
@@ -883,20 +749,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "apologise",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_047925_048025_apologise.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_047925_048025_apologise.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-047925_048025",
-    "Clearance": null,
-    "Aliases": [
-      "apologize"
-    ]
-  },
-  {
     "Gloss": "apostle",
     "Media": "bsl/open/open_apostle.mp4",
     "Poster": "bsl/open/open_apostle.webp",
@@ -917,18 +769,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=ZKQhq8yyIxc",
     "VariantId": "sign-monkey-ZKQhq8yyIxc",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "application",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_001525_001675_application.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_001525_001675_application.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [15.25s–16.75s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-001525_001675",
     "Clearance": null,
     "Aliases": []
   },
@@ -1001,42 +841,6 @@
     "Creator": "Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss",
     "SourceUrl": "https://osf.io/vqdwu/",
     "VariantId": "osf-iconicity-architect-a",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "are you actively involved in your school's parent council",
-    "Media": "bsl/corpus-clips/cc_zfhrfj8l7kg_000110_001065_are_you_actively_involved_in_your_school_s_paren.mp4",
-    "Poster": "bsl/corpus-clips/cc_zfhrfj8l7kg_000110_001065_are_you_actively_involved_in_your_school_s_paren.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=ZFHRFj8l7kg",
-    "VariantId": "cc-ZFHRFj8l7kg-000110_001065",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "are you ready",
-    "Media": "bsl/corpus-clips/cc_zoz_xr0jpao_002025_002185_are_you_ready.mp4",
-    "Poster": "bsl/corpus-clips/cc_zoz_xr0jpao_002025_002185_are_you_ready.webp",
-    "Source": "Amin & Yasmin — licensed YouTube BSL recording (trimmed phrase)",
-    "Licence": "CC-BY",
-    "Creator": "Amin & Yasmin",
-    "SourceUrl": "https://www.youtube.com/watch?v=zOz_xR0jPao",
-    "VariantId": "cc-zOz_xR0jPao-002025_002185",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "area",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_009925_010075_area.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_009925_010075_area.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [99.25s–100.75s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-009925_010075",
     "Clearance": null,
     "Aliases": []
   },
@@ -1341,20 +1145,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "ballot paper",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_014625_014810_ballot_paper.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_014625_014810_ballot_paper.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [146.25s–148.10s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-014625_014810",
-    "Clearance": null,
-    "Aliases": [
-      "ballot"
-    ]
-  },
-  {
     "Gloss": "banana",
     "Media": "bsl/sign-monkey/sm_e91__oyx1ns_617752.mp4",
     "Poster": "bsl/sign-monkey/sm_e91__oyx1ns_617752.webp",
@@ -1389,20 +1179,6 @@
     "VariantId": "sign-monkey-mqmAevxM934",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "barrier",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_002005_002105_barrier.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_002005_002105_barrier.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [20.05s–21.05s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-002005_002105",
-    "Clearance": null,
-    "Aliases": [
-      "barriers"
-    ]
   },
   {
     "Gloss": "basic",
@@ -1621,18 +1397,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "between",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_016405_016475_between.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_016405_016475_between.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [164.05s–164.75s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-016405_016475",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "bible",
     "Media": "bsl/open/open_bible.mp4",
     "Poster": "bsl/open/open_bible.webp",
@@ -1787,18 +1551,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=FecX2Cr49DM",
     "VariantId": "sign-monkey-FecX2Cr49DM",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "blood",
-    "Media": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_007750_008000_blood.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_007750_008000_blood.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [77.50s–80.00s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/7a.+Passing+urine+and+menstration%3A+British+Sign+Language+in+healthcare/1_dfrgdtaz",
-    "VariantId": "cc-ed_1_dfrgdtaz-007750_008000",
     "Clearance": null,
     "Aliases": []
   },
@@ -1971,18 +1723,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "both",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_015515_015620_both.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_015515_015620_both.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [155.15s–156.20s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-015515_015620",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "bottle",
     "Media": "bsl/sign-monkey/sm_kghimkwduj0_53d3db.mp4",
     "Poster": "bsl/sign-monkey/sm_kghimkwduj0_53d3db.webp",
@@ -2007,18 +1747,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "bottom",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_006920_006995_bottom.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_006920_006995_bottom.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [69.20s–69.95s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-006920_006995",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "bow down",
     "Media": "bsl/open/open_bow_down.mp4",
     "Poster": "bsl/open/open_bow_down.webp",
@@ -2027,18 +1755,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/98623101",
     "VariantId": "parlour-98623101",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "bowel cancer",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_001860_002065_bowel_cancer.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_001860_002065_bowel_cancer.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [18.60s–20.65s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-001860_002065",
     "Clearance": null,
     "Aliases": []
   },
@@ -2171,18 +1887,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-breathe",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "breathless",
-    "Media": "bsl/corpus-clips/cc_ed_1_cpmz82mh_041600_042000_breathless.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_cpmz82mh_041600_042000_breathless.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [416.00s–420.00s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/3.+Next+of+kin+and+general+assessment+questions.+British+sign+language+for+healthcare./1_cpmz82mh",
-    "VariantId": "cc-ed_1_cpmz82mh-041600_042000",
     "Clearance": null,
     "Aliases": []
   },
@@ -2595,20 +2299,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "can be tiring",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_001315_001435_can_be_tiring.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_001315_001435_can_be_tiring.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [13.15s–14.35s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-001315_001435",
-    "Clearance": null,
-    "Aliases": [
-      "tiring"
-    ]
-  },
-  {
     "Gloss": "can't be bothered",
     "Media": "bsl/osf-priming/osfp_cant_be_bothered.mp4",
     "Poster": "bsl/osf-priming/osfp_cant_be_bothered.webp",
@@ -2633,30 +2323,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "can work together to support children's progress at school",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_003510_003840_can_work_together_to_support_children_s_progress.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_003510_003840_can_work_together_to_support_children_s_progress.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [35.10s–38.40s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-003510_003840",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "candidate",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_017925_018065_candidate.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_017925_018065_candidate.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [179.25s–180.65s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-017925_018065",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "canoe",
     "Media": "bsl/osf-priming/osfp_canoe.mp4",
     "Poster": "bsl/osf-priming/osfp_canoe.webp",
@@ -2677,33 +2343,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/124460750",
     "VariantId": "parlour-124460750",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "captions",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_000435_000520_captions.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_000435_000520_captions.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [4.35s–5.20s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-000435_000520",
-    "Clearance": null,
-    "Aliases": [
-      "closed captions",
-      "subtitles"
-    ]
-  },
-  {
-    "Gloss": "captions are used by many people",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_000735_000955_captions_are_used_by_many_people.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_000735_000955_captions_are_used_by_many_people.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [7.35s–9.55s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-000735_000955",
     "Clearance": null,
     "Aliases": []
   },
@@ -2740,18 +2379,6 @@
     "Creator": "Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss",
     "SourceUrl": "https://osf.io/vqdwu/",
     "VariantId": "osf-iconicity-cards-b",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "care",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_004225_004305_care.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_004225_004305_care.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [42.25s–43.05s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-004225_004305",
     "Clearance": null,
     "Aliases": []
   },
@@ -2924,18 +2551,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "change",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_007525_007595_change.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_007525_007595_change.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [75.25s–75.95s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-007525_007595",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "change (clothes)",
     "Media": "bsl/open/open_change_clothes.mp4",
     "Poster": "bsl/open/open_change_clothes.webp",
@@ -2984,18 +2599,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "charity",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_019810_019910_charity.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_019810_019910_charity.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [198.10s–199.10s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-019810_019910",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "charity shop",
     "Media": "bsl/sign-monkey/sm_dqnufnjcc_8_8d5025.mp4",
     "Poster": "bsl/sign-monkey/sm_dqnufnjcc_8_8d5025.webp",
@@ -3016,30 +2619,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=T8RZsb5Oauk",
     "VariantId": "sign-monkey-T8RZsb5Oauk",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "check",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_002495_002545_check.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_002495_002545_check.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [24.95s–25.45s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-002495_002545",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "check if colours on your website can be customised",
-    "Media": "bsl/corpus-clips/cc_whrutjdlipi_003440_003700_check_if_colours_on_your_website_can_be_customis.mp4",
-    "Poster": "bsl/corpus-clips/cc_whrutjdlipi_003440_003700_check_if_colours_on_your_website_can_be_customis.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [34.40s–37.00s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=WHrutJdliPI",
-    "VariantId": "cc-WHrutJdliPI-003440_003700",
     "Clearance": null,
     "Aliases": []
   },
@@ -3344,45 +2923,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "clear",
-    "Media": "bsl/corpus-clips/cc_z6zatdyaxa0_006270_006335_clear.mp4",
-    "Poster": "bsl/corpus-clips/cc_z6zatdyaxa0_006270_006335_clear.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [62.70s–63.35s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=z6ZaTdyAxa0",
-    "VariantId": "cc-z6ZaTdyAxa0-006270_006335",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "clear heading",
-    "Media": "bsl/corpus-clips/cc_ezkb_55rmmw_002045_002320_clear_heading.mp4",
-    "Poster": "bsl/corpus-clips/cc_ezkb_55rmmw_002045_002320_clear_heading.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [20.45s–23.20s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=ezKb_55rMMw",
-    "VariantId": "cc-ezKb_55rMMw-002045_002320",
-    "Clearance": null,
-    "Aliases": [
-      "heading",
-      "headings"
-    ]
-  },
-  {
-    "Gloss": "climate",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_097580_097755_climate.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_097580_097755_climate.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-097580_097755",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "climbing",
     "Media": "bsl/sign-monkey/sm_id0kpydakhs_4c2944.mp4",
     "Poster": "bsl/sign-monkey/sm_id0kpydakhs_4c2944.webp",
@@ -3553,18 +3093,6 @@
     ]
   },
   {
-    "Gloss": "collect",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_018525_018595_collect.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_018525_018595_collect.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [185.25s–185.95s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-018525_018595",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "colour",
     "Media": "bsl/sign-monkey/sm_y5odzzfk54g_8b2e3a.mp4",
     "Poster": "bsl/sign-monkey/sm_y5odzzfk54g_8b2e3a.webp",
@@ -3627,18 +3155,6 @@
     ]
   },
   {
-    "Gloss": "common",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_002205_002270_common.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_002205_002270_common.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [22.05s–22.70s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-002205_002270",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "communication",
     "Media": "bsl/osf/osf_communication_b.mp4",
     "Poster": "bsl/osf/osf_communication_b.webp",
@@ -3663,44 +3179,6 @@
     "Aliases": [
       "miscommunication"
     ]
-  },
-  {
-    "Gloss": "community",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_008920_009015_community.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_008920_009015_community.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [89.20s–90.15s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-008920_009015",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "compensate",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_166975_167120_compensate.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_166975_167120_compensate.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-166975_167120",
-    "Clearance": null,
-    "Aliases": [
-      "compensation"
-    ]
-  },
-  {
-    "Gloss": "completely",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_161415_161535_completely.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_161415_161535_completely.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-161415_161535",
-    "Clearance": null,
-    "Aliases": []
   },
   {
     "Gloss": "complicated",
@@ -3775,21 +3253,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "confidentiality statement",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_005920_006080_confidentiality_statement.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_005920_006080_confidentiality_statement.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [59.20s–60.80s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-005920_006080",
-    "Clearance": null,
-    "Aliases": [
-      "confidential",
-      "confidentiality"
-    ]
-  },
-  {
     "Gloss": "confused",
     "Media": "bsl/sign-monkey/sm_8gslis7ckis_d1d6bd.mp4",
     "Poster": "bsl/sign-monkey/sm_8gslis7ckis_d1d6bd.webp",
@@ -3810,42 +3273,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/98623115",
     "VariantId": "parlour-98623115",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "connect",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_003940_004010_connect.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_003940_004010_connect.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [39.40s–40.10s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-003940_004010",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "content structure",
-    "Media": "bsl/corpus-clips/cc_ezkb_55rmmw_000265_000415_content_structure.mp4",
-    "Poster": "bsl/corpus-clips/cc_ezkb_55rmmw_000265_000415_content_structure.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [2.65s–4.15s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=ezKb_55rMMw",
-    "VariantId": "cc-ezKb_55rMMw-000265_000415",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "content that is well structured",
-    "Media": "bsl/corpus-clips/cc_ezkb_55rmmw_000710_000885_content_that_is_well_structured.mp4",
-    "Poster": "bsl/corpus-clips/cc_ezkb_55rmmw_000710_000885_content_that_is_well_structured.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [7.10s–8.85s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=ezKb_55rMMw",
-    "VariantId": "cc-ezKb_55rMMw-000710_000885",
     "Clearance": null,
     "Aliases": []
   },
@@ -4186,18 +3613,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "cross",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_017550_017650_cross.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_017550_017650_cross.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [175.50s–176.50s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-017550_017650",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "cross stitch",
     "Media": "bsl/sign-monkey/sm_mhlgjxbt7ee_914b9c.mp4",
     "Poster": "bsl/sign-monkey/sm_mhlgjxbt7ee_914b9c.webp",
@@ -4354,18 +3769,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "dairy",
-    "Media": "bsl/corpus-clips/cc_ed_1_v9xy2bc0_020600_020900_dairy.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_v9xy2bc0_020600_020900_dairy.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [206.00s–209.00s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/6.+Eating+and+Drinking%2C+allergies+and+intolerances%3A+British+Sign+Language+for+healthcare/1_v9xy2bc0",
-    "VariantId": "cc-ed_1_v9xy2bc0-020600_020900",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "dance",
     "Media": "bsl/open/open_dance.mp4",
     "Poster": "bsl/open/open_dance.webp",
@@ -4434,18 +3837,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=s_06BZCCf10",
     "VariantId": "sign-monkey-s_06BZCCf10",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "david torrance has raised an important question",
-    "Media": "bsl/corpus-clips/cc_cnja0dbh3zi_100220_100510_david_torrance_has_raised_an_important_question.mp4",
-    "Poster": "bsl/corpus-clips/cc_cnja0dbh3zi_100220_100510_david_torrance_has_raised_an_important_question.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (24 Nov 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=cnJA0dBH3zI",
-    "VariantId": "cc-cnJA0dBH3zI-100220_100510",
     "Clearance": null,
     "Aliases": []
   },
@@ -4582,18 +3973,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "deliver",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_190260_190385_deliver.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_190260_190385_deliver.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-190260_190385",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "demand",
     "Media": "bsl/osf-priming/osfp_demand.mp4",
     "Poster": "bsl/osf-priming/osfp_demand.webp",
@@ -4674,30 +4053,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-die",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "different",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_003535_003605_different.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_003535_003605_different.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [35.35s–36.05s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-003535_003605",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "difficult",
-    "Media": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_002980_003220_difficult.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_002980_003220_difficult.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [29.80s–32.20s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/7a.+Passing+urine+and+menstration%3A+British+Sign+Language+in+healthcare/1_dfrgdtaz",
-    "VariantId": "cc-ed_1_dfrgdtaz-002980_003220",
     "Clearance": null,
     "Aliases": []
   },
@@ -5173,18 +4528,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "each",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_015015_015110_each.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_015015_015110_each.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [150.15s–151.10s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-015015_015110",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "ear",
     "Media": "bsl/osf/osf_ear_e.mp4",
     "Poster": "bsl/osf/osf_ear_e.webp",
@@ -5233,18 +4576,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "easter",
-    "Media": "bsl/corpus-clips/cc_nh_okwtg6nu_002185_002450_easter.mp4",
-    "Poster": "bsl/corpus-clips/cc_nh_okwtg6nu_002185_002450_easter.webp",
-    "Source": "Ada C Shorts — Happy Easter BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "Ada C Shorts",
-    "SourceUrl": "https://www.youtube.com/watch?v=nH_oKwtg6nU",
-    "VariantId": "cc-nH_oKwtg6nU-002185_002450",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "easy",
     "Media": "bsl/open/open_easy.mp4",
     "Poster": "bsl/open/open_easy.webp",
@@ -5253,18 +4584,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/98623121",
     "VariantId": "parlour-98623121",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "easy to implement",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_003275_003395_easy_to_implement.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_003275_003395_easy_to_implement.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [32.75s–33.95s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-003275_003395",
     "Clearance": null,
     "Aliases": []
   },
@@ -5289,30 +4608,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=IP0BkczdxL4",
     "VariantId": "sign-monkey-IP0BkczdxL4",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "education",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_063210_063315_education.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_063210_063315_education.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-063210_063315",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "education and culture committee survey of parents",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_000290_000880_education_and_culture_committee_survey_of_parent.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_000290_000880_education_and_culture_committee_survey_of_parent.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [2.90s–8.80s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-000290_000880",
     "Clearance": null,
     "Aliases": []
   },
@@ -5349,18 +4644,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/98623122",
     "VariantId": "parlour-98623122",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "election",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_001095_001225_election.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_001095_001225_election.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [10.95s–12.25s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-001095_001225",
     "Clearance": null,
     "Aliases": []
   },
@@ -5409,18 +4692,6 @@
     "Creator": "Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss",
     "SourceUrl": "https://osf.io/vqdwu/",
     "VariantId": "osf-iconicity-email-b",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "emergency",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_002695_002775_emergency.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_002695_002775_emergency.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [26.95s–27.75s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-002695_002775",
     "Clearance": null,
     "Aliases": []
   },
@@ -5497,18 +4768,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "energy",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_114185_114285_energy.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_114185_114285_energy.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-114185_114285",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "england",
     "Media": "bsl/sign-monkey/sm_jj1ubehqpoc_9120c4.mp4",
     "Poster": "bsl/sign-monkey/sm_jj1ubehqpoc_9120c4.webp",
@@ -5545,30 +4804,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "envelope",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_018895_018975_envelope.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_018895_018975_envelope.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [188.95s–189.75s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-018895_018975",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "environment",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_008465_008600_environment.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_008465_008600_environment.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [84.65s–86.00s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-008465_008600",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "europe",
     "Media": "bsl/sign-monkey/sm_ubphhuc_tjw_5b0e38.mp4",
     "Poster": "bsl/sign-monkey/sm_ubphhuc_tjw_5b0e38.webp",
@@ -5577,18 +4812,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=UBPHhuC_tjw",
     "VariantId": "sign-monkey-UBPHhuC_tjw",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "even",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_002130_002195_even.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_002130_002195_even.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [21.30s–21.95s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-002130_002195",
     "Clearance": null,
     "Aliases": []
   },
@@ -5603,32 +4826,6 @@
     "VariantId": "osf-priming-evening",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "every",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_002635_002695_every.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_002635_002695_every.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [26.35s–26.95s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-002635_002695",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "everybody",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_001700_001795_everybody.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_001700_001795_everybody.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [17.00s–17.95s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-001700_001795",
-    "Clearance": null,
-    "Aliases": [
-      "everyone"
-    ]
   },
   {
     "Gloss": "everything",
@@ -5783,18 +4980,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/98623126",
     "VariantId": "parlour-98623126",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "extend",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_163265_163390_extend.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_163265_163390_extend.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-163265_163390",
     "Clearance": null,
     "Aliases": []
   },
@@ -5982,34 +5167,6 @@
     "VariantId": "osf-iconicity-feet-a",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "ferry",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_166235_166355_ferry.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_166235_166355_ferry.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-166235_166355",
-    "Clearance": null,
-    "Aliases": [
-      "ferries"
-    ]
-  },
-  {
-    "Gloss": "fever",
-    "Media": "bsl/corpus-clips/cc_ed_1_cpmz82mh_039700_040020_fever.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_cpmz82mh_039700_040020_fever.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [397.00s–400.20s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/3.+Next+of+kin+and+general+assessment+questions.+British+sign+language+for+healthcare./1_cpmz82mh",
-    "VariantId": "cc-ed_1_cpmz82mh-039700_040020",
-    "Clearance": null,
-    "Aliases": [
-      "temperature"
-    ]
   },
   {
     "Gloss": "few",
@@ -6432,18 +5589,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "free",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_022625_022685_free.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_022625_022685_free.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [226.25s–226.85s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-022625_022685",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "freezer",
     "Media": "bsl/sign-monkey/sm_9plusomcol8_0075b1.mp4",
     "Poster": "bsl/sign-monkey/sm_9plusomcol8_0075b1.webp",
@@ -6600,21 +5745,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "gaelic",
-    "Media": "bsl/corpus-clips/cc_idssnki9we4_000535_000608_gaelic.mp4",
-    "Poster": "bsl/corpus-clips/cc_idssnki9we4_000535_000608_gaelic.webp",
-    "Source": "The Scottish Parliament — The Secret Life of Gaelic and BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=IDSSnki9wE4",
-    "VariantId": "cc-IDSSnki9wE4-000535_000608",
-    "Clearance": null,
-    "Aliases": [
-      "gaelic (language)",
-      "scottish gaelic"
-    ]
-  },
-  {
     "Gloss": "game",
     "Media": "bsl/osf/osf_game_b.mp4",
     "Poster": "bsl/osf/osf_game_b.webp",
@@ -6683,18 +5813,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/121547139",
     "VariantId": "parlour-121547139",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "gather",
-    "Media": "bsl/corpus-clips/cc_z6zatdyaxa0_010065_010140_gather.mp4",
-    "Poster": "bsl/corpus-clips/cc_z6zatdyaxa0_010065_010140_gather.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [100.65s–101.40s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=z6ZaTdyAxa0",
-    "VariantId": "cc-z6ZaTdyAxa0-010065_010140",
     "Clearance": null,
     "Aliases": []
   },
@@ -6891,18 +6009,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "gluten",
-    "Media": "bsl/corpus-clips/cc_ed_1_v9xy2bc0_022450_022780_gluten.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_v9xy2bc0_022450_022780_gluten.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [224.50s–227.80s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/6.+Eating+and+Drinking%2C+allergies+and+intolerances%3A+British+Sign+Language+for+healthcare/1_v9xy2bc0",
-    "VariantId": "cc-ed_1_v9xy2bc0-022450_022780",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "go",
     "Media": "bsl/sign-monkey/sm__jslkhwwkea_e42903.mp4",
     "Poster": "bsl/sign-monkey/sm__jslkhwwkea_e42903.webp",
@@ -7083,18 +6189,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "government",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_013475_013570_government.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_013475_013570_government.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-013475_013570",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "grandfather",
     "Media": "bsl/sign-monkey/sm_f0oxcdig68i_d697fe.mp4",
     "Poster": "bsl/sign-monkey/sm_f0oxcdig68i_d697fe.webp",
@@ -7165,18 +6259,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "great",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_013235_013300_great.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_013235_013300_great.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [132.35s–133.00s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-013235_013300",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "greece",
     "Media": "bsl/sign-monkey/sm_n_-wmoeiec8_7010a8.mp4",
     "Poster": "bsl/sign-monkey/sm_n_-wmoeiec8_7010a8.webp",
@@ -7221,18 +6303,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=o2TMsy4dleA",
     "VariantId": "sign-monkey-o2TMsy4dleA",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "grey text on a light blue background",
-    "Media": "bsl/corpus-clips/cc_whrutjdlipi_002430_002690_grey_text_on_a_light_blue_background.mp4",
-    "Poster": "bsl/corpus-clips/cc_whrutjdlipi_002430_002690_grey_text_on_a_light_blue_background.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [24.30s–26.90s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=WHrutJdliPI",
-    "VariantId": "cc-WHrutJdliPI-002430_002690",
     "Clearance": null,
     "Aliases": []
   },
@@ -7501,18 +6571,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "happy easter",
-    "Media": "bsl/corpus-clips/cc_nh_okwtg6nu_000215_000695_happy_easter.mp4",
-    "Poster": "bsl/corpus-clips/cc_nh_okwtg6nu_000215_000695_happy_easter.webp",
-    "Source": "Ada C Shorts — Happy Easter BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "Ada C Shorts",
-    "SourceUrl": "https://www.youtube.com/watch?v=nH_oKwtg6nU",
-    "VariantId": "cc-nH_oKwtg6nU-000215_000695",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "hard",
     "Media": "bsl/open/open_hard.mp4",
     "Poster": "bsl/open/open_hard.webp",
@@ -7545,18 +6603,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=cxW77dwJ6ks",
     "VariantId": "sign-monkey-cxW77dwJ6ks",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "have you eaten",
-    "Media": "bsl/corpus-clips/cc_hcogyal7tbm_004575_004700_have_you_eaten.mp4",
-    "Poster": "bsl/corpus-clips/cc_hcogyal7tbm_004575_004700_have_you_eaten.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [45.75s–47.00s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=HcOgyaL7tBM",
-    "VariantId": "cc-HcOgyaL7tBM-004575_004700",
     "Clearance": null,
     "Aliases": []
   },
@@ -7669,20 +6715,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "hello everyone my name is thomas",
-    "Media": "bsl/corpus-clips/cc_ympoglcveaw_000710_001020_hello_everyone_my_name_is_thomas.mp4",
-    "Poster": "bsl/corpus-clips/cc_ympoglcveaw_000710_001020_hello_everyone_my_name_is_thomas.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [7.10s–10.20s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=yMPOGlCvEAw",
-    "VariantId": "cc-yMPOGlCvEAw-000710_001020",
-    "Clearance": null,
-    "Aliases": [
-      "hello everyone"
-    ]
-  },
-  {
     "Gloss": "help",
     "Media": "bsl/sign-monkey/sm_2va9ynbefue_472917.mp4",
     "Poster": "bsl/sign-monkey/sm_2va9ynbefue_472917.webp",
@@ -7717,20 +6749,6 @@
     "VariantId": "sign-monkey-AuP8l2HHW3c",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "high contrast mode",
-    "Media": "bsl/corpus-clips/cc_whrutjdlipi_000145_000430_high_contrast_mode.mp4",
-    "Poster": "bsl/corpus-clips/cc_whrutjdlipi_000145_000430_high_contrast_mode.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [1.45s–4.30s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=WHrutJdliPI",
-    "VariantId": "cc-WHrutJdliPI-000145_000430",
-    "Clearance": null,
-    "Aliases": [
-      "high contrast"
-    ]
   },
   {
     "Gloss": "hiking",
@@ -7925,18 +6943,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "hope you book in your ticket",
-    "Media": "bsl/corpus-clips/cc_idssnki9we4_005780_006050_hope_you_book_in_your_ticket.mp4",
-    "Poster": "bsl/corpus-clips/cc_idssnki9we4_005780_006050_hope_you_book_in_your_ticket.webp",
-    "Source": "The Scottish Parliament — The Secret Life of Gaelic and BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=IDSSnki9wE4",
-    "VariantId": "cc-IDSSnki9wE4-005780_006050",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "horrible",
     "Media": "bsl/osf-priming/osfp_horrible.mp4",
     "Poster": "bsl/osf-priming/osfp_horrible.webp",
@@ -8033,18 +7039,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "housing",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_008120_008205_housing.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_008120_008205_housing.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [81.20s–82.05s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-008120_008205",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "how",
     "Media": "bsl/sign-monkey/sm_56xtomaj2uk_cca601.mp4",
     "Poster": "bsl/sign-monkey/sm_56xtomaj2uk_cca601.webp",
@@ -8129,18 +7123,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "hundred",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_004225_004295_hundred.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_004225_004295_hundred.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [42.25s–42.95s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-004225_004295",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "hungry",
     "Media": "bsl/sign-monkey/sm_kujrao5cahk_667b04.mp4",
     "Poster": "bsl/sign-monkey/sm_kujrao5cahk_667b04.webp",
@@ -8177,74 +7159,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "i am confident that the school will help me if i have any questions",
-    "Media": "bsl/corpus-clips/cc_yzbuqdkiuzk_000075_001005_i_am_confident_that_the_school_will_help_me_if_i.mp4",
-    "Poster": "bsl/corpus-clips/cc_yzbuqdkiuzk_000075_001005_i_am_confident_that_the_school_will_help_me_if_i.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [0.75s–10.05s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=yzbuqdkiuZk",
-    "VariantId": "cc-yzbuqdkiuZk-000075_001005",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "i am fine",
-    "Media": "bsl/corpus-clips/cc_hcogyal7tbm_004350_004465_i_am_fine.mp4",
-    "Poster": "bsl/corpus-clips/cc_hcogyal7tbm_004350_004465_i_am_fine.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [43.50s–44.65s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=HcOgyaL7tBM",
-    "VariantId": "cc-HcOgyaL7tBM-004350_004465",
-    "Clearance": null,
-    "Aliases": [
-      "i'm fine"
-    ]
-  },
-  {
-    "Gloss": "i'd like to invite you to come to the scottish parliament",
-    "Media": "bsl/corpus-clips/cc_r2_vvgunxra_000410_000710_i_d_like_to_invite_you_to_come_to_the_scottish_p.mp4",
-    "Poster": "bsl/corpus-clips/cc_r2_vvgunxra_000410_000710_i_d_like_to_invite_you_to_come_to_the_scottish_p.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=r2_VVgUnXrA",
-    "VariantId": "cc-r2_VVgUnXrA-000410_000710",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "i don't understand",
-    "Media": "bsl/corpus-clips/cc_hcogyal7tbm_005435_005610_i_don_t_understand.mp4",
-    "Poster": "bsl/corpus-clips/cc_hcogyal7tbm_005435_005610_i_don_t_understand.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [54.35s–56.10s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=HcOgyaL7tBM",
-    "VariantId": "cc-HcOgyaL7tBM-005435_005610",
-    "Clearance": null,
-    "Aliases": [
-      "do not understand",
-      "don't understand",
-      "don’t understand"
-    ]
-  },
-  {
-    "Gloss": "i hope we meet again",
-    "Media": "bsl/corpus-clips/cc_hcogyal7tbm_006085_006275_i_hope_we_meet_again.mp4",
-    "Poster": "bsl/corpus-clips/cc_hcogyal7tbm_006085_006275_i_hope_we_meet_again.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [60.85s–62.75s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=HcOgyaL7tBM",
-    "VariantId": "cc-HcOgyaL7tBM-006085_006275",
-    "Clearance": null,
-    "Aliases": [
-      "meet again"
-    ]
-  },
-  {
     "Gloss": "i'll be damned",
     "Media": "bsl/osf-priming/osfp_ill_be_damned.mp4",
     "Poster": "bsl/osf-priming/osfp_ill_be_damned.webp",
@@ -8255,20 +7169,6 @@
     "VariantId": "osf-priming-ill_be_damned",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "i understand",
-    "Media": "bsl/corpus-clips/cc_hcogyal7tbm_005765_005935_i_understand.mp4",
-    "Poster": "bsl/corpus-clips/cc_hcogyal7tbm_005765_005935_i_understand.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [57.65s–59.35s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=HcOgyaL7tBM",
-    "VariantId": "cc-HcOgyaL7tBM-005765_005935",
-    "Clearance": null,
-    "Aliases": [
-      "do understand"
-    ]
   },
   {
     "Gloss": "ice",
@@ -8355,18 +7255,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "if you have any questions about the bsl hub or its contents please contact us",
-    "Media": "bsl/corpus-clips/cc_x4ky3x0m1fu_003120_003615_if_you_have_any_questions_about_the_bsl_hub_or_i.mp4",
-    "Poster": "bsl/corpus-clips/cc_x4ky3x0m1fu_003120_003615_if_you_have_any_questions_about_the_bsl_hub_or_i.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [31.20s–36.15s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=X4Ky3X0M1FU",
-    "VariantId": "cc-X4Ky3X0M1FU-003120_003615",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "ignore",
     "Media": "bsl/osf-priming/osfp_ignore.mp4",
     "Poster": "bsl/osf-priming/osfp_ignore.webp",
@@ -8391,18 +7279,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "important question",
-    "Media": "bsl/corpus-clips/cc_cnja0dbh3zi_100330_100505_important_question.mp4",
-    "Poster": "bsl/corpus-clips/cc_cnja0dbh3zi_100330_100505_important_question.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (24 Nov 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=cnJA0dBH3zI",
-    "VariantId": "cc-cnJA0dBH3zI-100330_100505",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "impressed",
     "Media": "bsl/open/open_impressed.mp4",
     "Poster": "bsl/open/open_impressed.webp",
@@ -8423,18 +7299,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/102811234",
     "VariantId": "parlour-102811234",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "independent",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_020335_020460_independent.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_020335_020460_independent.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [203.35s–204.60s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-020335_020460",
     "Clearance": null,
     "Aliases": []
   },
@@ -8643,30 +7507,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "irregular",
-    "Media": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_015140_015440_irregular.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_015140_015440_irregular.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [151.40s–154.40s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/7a.+Passing+urine+and+menstration%3A+British+Sign+Language+in+healthcare/1_dfrgdtaz",
-    "VariantId": "cc-ed_1_dfrgdtaz-015140_015440",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "is easier to read and understand",
-    "Media": "bsl/corpus-clips/cc_ezkb_55rmmw_000885_001105_is_easier_to_read_and_understand.mp4",
-    "Poster": "bsl/corpus-clips/cc_ezkb_55rmmw_000885_001105_is_easier_to_read_and_understand.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [8.85s–11.05s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=ezKb_55rMMw",
-    "VariantId": "cc-ezKb_55rMMw-000885_001105",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "islam",
     "Media": "bsl/licensed/licensed_lb_qvn8nswy_islam.mp4",
     "Poster": "bsl/licensed/licensed_lb_qvn8nswy_islam.webp",
@@ -8703,30 +7543,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "it is important that schools and parents work together",
-    "Media": "bsl/corpus-clips/cc_exzpdtuydas_000110_001075_it_is_important_that_schools_and_parents_work_to.mp4",
-    "Poster": "bsl/corpus-clips/cc_exzpdtuydas_000110_001075_it_is_important_that_schools_and_parents_work_to.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [1.10s–10.75s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=exzpdtuyDAs",
-    "VariantId": "cc-exzpdtuyDAs-000110_001075",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "it shouldn't be this way",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_004640_004805_it_shouldn_t_be_this_way.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_004640_004805_it_shouldn_t_be_this_way.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [46.40s–48.05s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-004640_004805",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "it will do",
     "Media": "bsl/osf-priming/osfp_it_will_do.mp4",
     "Poster": "bsl/osf-priming/osfp_it_will_do.webp",
@@ -8735,18 +7551,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-it_will_do",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "it would be helpful for us if you could provide your postcode",
-    "Media": "bsl/corpus-clips/cc_dkgyj3dndg4_000075_000950_it_would_be_helpful_for_us_if_you_could_provide_.mp4",
-    "Poster": "bsl/corpus-clips/cc_dkgyj3dndg4_000075_000950_it_would_be_helpful_for_us_if_you_could_provide_.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [0.75s–9.50s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=DKGyj3dNdG4",
-    "VariantId": "cc-DKGyj3dNdG4-000075_000950",
     "Clearance": null,
     "Aliases": []
   },
@@ -8907,18 +7711,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "join",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_025045_025115_join.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_025045_025115_join.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [250.45s–251.15s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-025045_025115",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "joke",
     "Media": "bsl/open/open_joke.mp4",
     "Poster": "bsl/open/open_joke.webp",
@@ -8999,18 +7791,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=DPwbHSR8t4c",
     "VariantId": "sign-monkey-DPwbHSR8t4c",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "justice",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_008250_008435_justice.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_008250_008435_justice.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [82.50s–84.35s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-008250_008435",
     "Clearance": null,
     "Aliases": []
   },
@@ -9097,23 +7877,6 @@
     "VariantId": "osf-iconicity-keyboard-d",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "kilogram",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_174815_174905_kilogram.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_174815_174905_kilogram.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-174815_174905",
-    "Clearance": null,
-    "Aliases": [
-      "kg",
-      "kilo",
-      "kilograms",
-      "kilos"
-    ]
   },
   {
     "Gloss": "kitchen",
@@ -9224,18 +7987,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "language",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_001645_001720_language.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_001645_001720_language.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [16.45s–17.20s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-001645_001720",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "laptop",
     "Media": "bsl/sign-monkey/sm_zgjpyqsuoki_8a5bf9.mp4",
     "Poster": "bsl/sign-monkey/sm_zgjpyqsuoki_8a5bf9.webp",
@@ -9244,18 +7995,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=ZGjpYqsuoKI",
     "VariantId": "sign-monkey-ZGjpYqsuoKI",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "large",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_000970_001030_large.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_000970_001030_large.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [9.70s–10.30s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-000970_001030",
     "Clearance": null,
     "Aliases": []
   },
@@ -9316,18 +8055,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=DUeTSOEr5MQ",
     "VariantId": "sign-monkey-DUeTSOEr5MQ",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "later",
-    "Media": "bsl/corpus-clips/cc_74_jrkjjmou_001470_001545_later.mp4",
-    "Poster": "bsl/corpus-clips/cc_74_jrkjjmou_001470_001545_later.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [14.70s–15.45s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=74-JRkJJMoU",
-    "VariantId": "cc-74-JRkJJMoU-001470_001545",
     "Clearance": null,
     "Aliases": []
   },
@@ -9704,18 +8431,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "list format",
-    "Media": "bsl/corpus-clips/cc_ezkb_55rmmw_002320_002560_list_format.mp4",
-    "Poster": "bsl/corpus-clips/cc_ezkb_55rmmw_002320_002560_list_format.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [23.20s–25.60s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=ezKb_55rMMw",
-    "VariantId": "cc-ezKb_55rMMw-002320_002560",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "little",
     "Media": "bsl/sign-monkey/sm_wtur0rryi8c_d94100.mp4",
     "Poster": "bsl/sign-monkey/sm_wtur0rryi8c_d94100.webp",
@@ -9848,18 +8563,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "look forward to you coming to the scottish parliament",
-    "Media": "bsl/corpus-clips/cc_r2_vvgunxra_003310_003640_look_forward_to_you_coming_to_the_scottish_parli.mp4",
-    "Poster": "bsl/corpus-clips/cc_r2_vvgunxra_003310_003640_look_forward_to_you_coming_to_the_scottish_parli.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=r2_VVgUnXrA",
-    "VariantId": "cc-r2_VVgUnXrA-003310_003640",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "lord",
     "Media": "bsl/open/open_lord.mp4",
     "Poster": "bsl/open/open_lord.webp",
@@ -9882,32 +8585,6 @@
     "VariantId": "sign-monkey-BZRO9Qy4GZI",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "lose",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_003135_003265_lose.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_003135_003265_lose.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [31.35s–32.65s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-003135_003265",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "lot",
-    "Media": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_007160_007420_lot.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_007160_007420_lot.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [71.60s–74.20s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/7a.+Passing+urine+and+menstration%3A+British+Sign+Language+in+healthcare/1_dfrgdtaz",
-    "VariantId": "cc-ed_1_dfrgdtaz-007160_007420",
-    "Clearance": null,
-    "Aliases": [
-      "lots"
-    ]
   },
   {
     "Gloss": "lots",
@@ -10006,18 +8683,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "main",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_001395_001465_main.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_001395_001465_main.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [13.95s–14.65s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-001395_001465",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "make",
     "Media": "bsl/open/open_make.mp4",
     "Poster": "bsl/open/open_make.webp",
@@ -10028,20 +8693,6 @@
     "VariantId": "parlour-98623150",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "make sure",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_015235_015325_make_sure.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_015235_015325_make_sure.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [152.35s–153.25s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-015235_015325",
-    "Clearance": null,
-    "Aliases": [
-      "sure"
-    ]
   },
   {
     "Gloss": "malaysia",
@@ -10064,18 +8715,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=ZV5wB9lWPUg",
     "VariantId": "sign-monkey-ZV5wB9lWPUg",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "many",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_000850_000920_many.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_000850_000920_many.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [8.50s–9.20s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-000850_000920",
     "Clearance": null,
     "Aliases": []
   },
@@ -10552,18 +9191,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "most",
-    "Media": "bsl/corpus-clips/cc_z6zatdyaxa0_005736_005795_most.mp4",
-    "Poster": "bsl/corpus-clips/cc_z6zatdyaxa0_005736_005795_most.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [57.36s–57.95s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=z6ZaTdyAxa0",
-    "VariantId": "cc-z6ZaTdyAxa0-005736_005795",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "mother",
     "Media": "bsl/sign-monkey/sm_zramuk6opma_e5f6dd.mp4",
     "Poster": "bsl/sign-monkey/sm_zramuk6opma_e5f6dd.webp",
@@ -10635,18 +9262,6 @@
     "Creator": "Gerardo Ortega, Annika Schiefner, Nia Lazarus and Pamela Perniss",
     "SourceUrl": "https://osf.io/vqdwu/",
     "VariantId": "osf-iconicity-mouth-b",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "move",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_007165_007240_move.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_007165_007240_move.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [71.65s–72.40s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-007165_007240",
     "Clearance": null,
     "Aliases": []
   },
@@ -10759,18 +9374,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "my child is in",
-    "Media": "bsl/corpus-clips/cc_azxwiwrn2sa_000110_000600_my_child_is_in.mp4",
-    "Poster": "bsl/corpus-clips/cc_azxwiwrn2sa_000110_000600_my_child_is_in.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [1.10s–6.00s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=azXWIwrN2sA",
-    "VariantId": "cc-azXWIwrN2sA-000110_000600",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "nail",
     "Media": "bsl/osf/osf_nail_b.mp4",
     "Poster": "bsl/osf/osf_nail_b.webp",
@@ -10807,18 +9410,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "need",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_005985_006075_need.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_005985_006075_need.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [59.85s–60.75s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-005985_006075",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "nephew",
     "Media": "bsl/sign-monkey/sm_yhhbe2rhds8_83c4e8.mp4",
     "Poster": "bsl/sign-monkey/sm_yhhbe2rhds8_83c4e8.webp",
@@ -10839,18 +9430,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/121547160",
     "VariantId": "parlour-121547160",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "neutral",
-    "Media": "bsl/corpus-clips/cc_dikpxl4kcqc_001695_001915_neutral.mp4",
-    "Poster": "bsl/corpus-clips/cc_dikpxl4kcqc_001695_001915_neutral.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=DIKpXl4Kcqc",
-    "VariantId": "cc-DIKpXl4Kcqc-001695_001915",
     "Clearance": null,
     "Aliases": []
   },
@@ -11085,30 +9664,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "nobody",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_021790_021855_nobody.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_021790_021855_nobody.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [217.90s–218.55s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-021790_021855",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "noisy",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_001205_001280_noisy.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_001205_001280_noisy.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [12.05s–12.80s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-001205_001280",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "noodles",
     "Media": "bsl/sign-monkey/sm_-idonaciuco_6a35e3.mp4",
     "Poster": "bsl/sign-monkey/sm_-idonaciuco_6a35e3.webp",
@@ -11265,18 +9820,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "nursery",
-    "Media": "bsl/corpus-clips/cc_kog3r88z5ta_001175_001430_nursery.mp4",
-    "Poster": "bsl/corpus-clips/cc_kog3r88z5ta_001175_001430_nursery.webp",
-    "Source": "Ada C Shorts — Scotland School Years in BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "Ada C Shorts",
-    "SourceUrl": "https://www.youtube.com/watch?v=kog3r88Z5TA",
-    "VariantId": "cc-kog3r88Z5TA-001175_001430",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "nut",
     "Media": "bsl/sign-monkey/sm_tzzaiw4-1zc_6f6406.mp4",
     "Poster": "bsl/sign-monkey/sm_tzzaiw4-1zc_6f6406.webp",
@@ -11285,18 +9828,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=tzzaIW4-1Zc",
     "VariantId": "sign-monkey-tzzaIW4-1Zc",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "nuts",
-    "Media": "bsl/corpus-clips/cc_ed_1_v9xy2bc0_019350_019650_nuts.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_v9xy2bc0_019350_019650_nuts.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [193.50s–196.50s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/6.+Eating+and+Drinking%2C+allergies+and+intolerances%3A+British+Sign+Language+for+healthcare/1_v9xy2bc0",
-    "VariantId": "cc-ed_1_v9xy2bc0-019350_019650",
     "Clearance": null,
     "Aliases": []
   },
@@ -11321,18 +9852,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/121547164",
     "VariantId": "parlour-121547164",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "obvious",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_008690_008765_obvious.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_008690_008765_obvious.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [86.90s–87.65s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-008690_008765",
     "Clearance": null,
     "Aliases": []
   },
@@ -11397,18 +9916,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "offer",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_002610_002680_offer.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_002610_002680_offer.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [26.10s–26.80s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-002610_002680",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "office",
     "Media": "bsl/sign-monkey/sm_gycefwl4bqy_945e3c.mp4",
     "Poster": "bsl/sign-monkey/sm_gycefwl4bqy_945e3c.webp",
@@ -11417,18 +9924,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=gycefwl4BQY",
     "VariantId": "sign-monkey-gycefwl4BQY",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "often",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_002430_002500_often.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_002430_002500_often.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [24.30s–25.00s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-002430_002500",
     "Clearance": null,
     "Aliases": []
   },
@@ -11529,18 +10024,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "once",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_014910_015015_once.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_014910_015015_once.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [149.10s–150.15s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-014910_015015",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "onion",
     "Media": "bsl/sign-monkey/sm_dggamyoeb0u_3a6aba.mp4",
     "Poster": "bsl/sign-monkey/sm_dggamyoeb0u_3a6aba.webp",
@@ -11549,18 +10032,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=dgGaMYOEB0U",
     "VariantId": "sign-monkey-dgGaMYOEB0U",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "only",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_020765_020905_only.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_020765_020905_only.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [207.65s–209.05s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-020765_020905",
     "Clearance": null,
     "Aliases": []
   },
@@ -11577,18 +10048,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "open",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_001810_001905_open.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_001810_001905_open.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [18.10s–19.05s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-001810_001905",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "opening prayer",
     "Media": "bsl/open/open_opening_prayer.mp4",
     "Poster": "bsl/open/open_opening_prayer.webp",
@@ -11597,18 +10056,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/98623159",
     "VariantId": "parlour-98623159",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "opposite",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_017650_017780_opposite.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_017650_017780_opposite.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [176.50s–177.80s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-017650_017780",
     "Clearance": null,
     "Aliases": []
   },
@@ -11673,18 +10120,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "over",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_003270_003340_over.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_003270_003340_over.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [32.70s–33.40s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-003270_003340",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "overcome",
     "Media": "bsl/open/open_overcome.mp4",
     "Poster": "bsl/open/open_overcome.webp",
@@ -11717,18 +10152,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/130077521",
     "VariantId": "parlour-130077521",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "pain",
-    "Media": "bsl/corpus-clips/cc_ed_1_cpmz82mh_027750_028020_pain.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_cpmz82mh_027750_028020_pain.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [277.50s–280.20s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/3.+Next+of+kin+and+general+assessment+questions.+British+sign+language+for+healthcare./1_cpmz82mh",
-    "VariantId": "cc-ed_1_cpmz82mh-027750_028020",
     "Clearance": null,
     "Aliases": []
   },
@@ -11829,20 +10252,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "parent",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_008575_008655_parent.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_008575_008655_parent.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [85.75s–86.55s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-008575_008655",
-    "Clearance": null,
-    "Aliases": [
-      "parents"
-    ]
-  },
-  {
     "Gloss": "parents",
     "Media": "bsl/sign-monkey/sm_93u5bllhd3y_97572e.mp4",
     "Poster": "bsl/sign-monkey/sm_93u5bllhd3y_97572e.webp",
@@ -11891,18 +10300,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "parliament",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_024455_024585_parliament.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_024455_024585_parliament.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-024455_024585",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "parsnip",
     "Media": "bsl/sign-monkey/sm_injvttdisac_1b89e0.mp4",
     "Poster": "bsl/sign-monkey/sm_injvttdisac_1b89e0.webp",
@@ -11937,20 +10334,6 @@
     "VariantId": "osf-iconicity-party-b",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "passengers",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_175155_175390_passengers.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_175155_175390_passengers.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-175155_175390",
-    "Clearance": null,
-    "Aliases": [
-      "passenger"
-    ]
   },
   {
     "Gloss": "past",
@@ -12117,18 +10500,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-people",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "people who have hearing disabilities",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_000975_001155_people_who_have_hearing_disabilities.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_000975_001155_people_who_have_hearing_disabilities.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [9.75s–11.55s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-000975_001155",
     "Clearance": null,
     "Aliases": []
   },
@@ -12459,32 +10830,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "please type your postcode in the box",
-    "Media": "bsl/corpus-clips/cc_dkgyj3dndg4_001320_001605_please_type_your_postcode_in_the_box.mp4",
-    "Poster": "bsl/corpus-clips/cc_dkgyj3dndg4_001320_001605_please_type_your_postcode_in_the_box.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [13.20s–16.05s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=DKGyj3dNdG4",
-    "VariantId": "cc-DKGyj3dNdG4-001320_001605",
-    "Clearance": null,
-    "Aliases": [
-      "postcode"
-    ]
-  },
-  {
-    "Gloss": "please type your response in the box",
-    "Media": "bsl/corpus-clips/cc_ii27juaaxdo_001215_001695_please_type_your_response_in_the_box.mp4",
-    "Poster": "bsl/corpus-clips/cc_ii27juaaxdo_001215_001695_please_type_your_response_in_the_box.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [12.15s–16.95s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=Ii27JUaaXDo",
-    "VariantId": "cc-Ii27JUaaXDo-001215_001695",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "pleased",
     "Media": "bsl/osf-priming/osfp_pleased.mp4",
     "Poster": "bsl/osf-priming/osfp_pleased.webp",
@@ -12493,18 +10838,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-pleased",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "plenty",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_012475_012565_plenty.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_012475_012565_plenty.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [124.75s–125.65s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-012475_012565",
     "Clearance": null,
     "Aliases": []
   },
@@ -12593,20 +10926,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "poll card",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_002135_002345_poll_card.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_002135_002345_poll_card.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [21.35s–23.45s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-002135_002345",
-    "Clearance": null,
-    "Aliases": [
-      "card"
-    ]
-  },
-  {
     "Gloss": "pool",
     "Media": "bsl/osf-priming/osfp_pool.mp4",
     "Poster": "bsl/osf-priming/osfp_pool.webp",
@@ -12651,18 +10970,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/100580461",
     "VariantId": "parlour-100580461",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "post",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_016895_016990_post.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_016895_016990_post.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [168.95s–169.90s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-016895_016990",
     "Clearance": null,
     "Aliases": []
   },
@@ -12763,30 +11070,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "press",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_006275_006335_press.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_006275_006335_press.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [62.75s–63.35s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-006275_006335",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "press the enter key",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_006065_006185_press_the_enter_key.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_006065_006185_press_the_enter_key.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [60.65s–61.85s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-006065_006185",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "pretend",
     "Media": "bsl/osf-priming/osfp_pretend.mp4",
     "Poster": "bsl/osf-priming/osfp_pretend.webp",
@@ -12871,18 +11154,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "private",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_006550_006620_private.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_006550_006620_private.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [65.50s–66.20s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-006550_006620",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "problem",
     "Media": "bsl/open/open_problem.mp4",
     "Poster": "bsl/open/open_problem.webp",
@@ -12903,18 +11174,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/123810254",
     "VariantId": "parlour-123810254",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "progress",
-    "Media": "bsl/corpus-clips/cc_cvgyuivci_k_088805_088940_progress.mp4",
-    "Poster": "bsl/corpus-clips/cc_cvgyuivci_k_088805_088940_progress.webp",
-    "Source": "The Scottish Parliament — FMQ BSL broadcast (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=CVGyuivCi_k",
-    "VariantId": "cc-CVGyuivCi_k-088805_088940",
     "Clearance": null,
     "Aliases": []
   },
@@ -12991,20 +11250,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "proxy",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_000235_000370_proxy.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_000235_000370_proxy.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [2.35s–3.70s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-000235_000370",
-    "Clearance": null,
-    "Aliases": [
-      "vote by proxy"
-    ]
-  },
-  {
     "Gloss": "psalm",
     "Media": "bsl/open/open_psalm.mp4",
     "Poster": "bsl/open/open_psalm.webp",
@@ -13037,18 +11282,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=MYJmuzWKxfc",
     "VariantId": "sign-monkey-MYJmuzWKxfc",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "public",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_021315_021390_public.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_021315_021390_public.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [213.15s–213.90s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-021315_021390",
     "Clearance": null,
     "Aliases": []
   },
@@ -13197,18 +11430,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "quiet",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_006400_006465_quiet.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_006400_006465_quiet.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [64.00s–64.65s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-006400_006465",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "quorum (lds)",
     "Media": "bsl/open/open_quorum_lds.mp4",
     "Poster": "bsl/open/open_quorum_lds.webp",
@@ -13305,18 +11526,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "range",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_007620_007715_range.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_007620_007715_range.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [76.20s–77.15s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-007620_007715",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "rare",
     "Media": "bsl/open/open_rare.mp4",
     "Poster": "bsl/open/open_rare.webp",
@@ -13337,18 +11546,6 @@
     "Creator": "Nathanael Farley",
     "SourceUrl": "https://vimeo.com/groups/thebslparlour/videos/100580463",
     "VariantId": "parlour-100580463",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "reach",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_003090_003165_reach.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_003090_003165_reach.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [30.90s–31.65s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-003090_003165",
     "Clearance": null,
     "Aliases": []
   },
@@ -13413,18 +11610,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "receive",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_003295_003460_receive.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_003295_003460_receive.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [32.95s–34.60s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-003295_003460",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "reception",
     "Media": "bsl/licensed/licensed_3ov_faid7gy.mp4",
     "Poster": "bsl/licensed/licensed_3ov_faid7gy.webp",
@@ -13469,30 +11654,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-refuse",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "region",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_010125_010275_region.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_010125_010275_region.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [101.25s–102.75s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-010125_010275",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "regular",
-    "Media": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_013550_013850_regular.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_dfrgdtaz_013550_013850_regular.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [135.50s–138.50s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/7a.+Passing+urine+and+menstration%3A+British+Sign+Language+in+healthcare/1_dfrgdtaz",
-    "VariantId": "cc-ed_1_dfrgdtaz-013550_013850",
     "Clearance": null,
     "Aliases": []
   },
@@ -13613,18 +11774,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=Yw-w91iLYKg",
     "VariantId": "sign-monkey-Yw-w91iLYKg",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "represent",
-    "Media": "bsl/corpus-clips/cc_as_bvoqwhm4_017175_017325_represent.mp4",
-    "Poster": "bsl/corpus-clips/cc_as_bvoqwhm4_017175_017325_represent.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [171.75s–173.25s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=AS_BVOqWHm4",
-    "VariantId": "cc-AS_BVOqWHm4-017175_017325",
     "Clearance": null,
     "Aliases": []
   },
@@ -14037,18 +12186,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "same",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_007275_007340_same.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_007275_007340_same.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [72.75s–73.40s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-007275_007340",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "sanctify",
     "Media": "bsl/open/open_sanctify.mp4",
     "Poster": "bsl/open/open_sanctify.webp",
@@ -14093,18 +12230,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=KULXxHjQ5og",
     "VariantId": "sign-monkey-KULXxHjQ5og",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "save",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_006250_006335_save.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_006250_006335_save.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [62.50s–63.35s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-006250_006335",
     "Clearance": null,
     "Aliases": []
   },
@@ -14349,30 +12474,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "send",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_019020_019085_send.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_019020_019085_send.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [190.20s–190.85s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-019020_019085",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "sensitive",
-    "Media": "bsl/corpus-clips/cc_ed_1_iv9q2x7v_014050_014350_sensitive.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_iv9q2x7v_014050_014350_sensitive.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [140.50s–143.50s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/4.+Pain+assessment+questions%3A+British+Sign+Language+for+healthcare/1_iv9q2x7v",
-    "VariantId": "cc-ed_1_iv9q2x7v-014050_014350",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "separate",
     "Media": "bsl/open/open_separate.mp4",
     "Poster": "bsl/open/open_separate.webp",
@@ -14555,18 +12656,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "sharp",
-    "Media": "bsl/corpus-clips/cc_ed_1_iv9q2x7v_013640_013900_sharp.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_iv9q2x7v_013640_013900_sharp.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [136.40s–139.00s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/4.+Pain+assessment+questions%3A+British+Sign+Language+for+healthcare/1_iv9q2x7v",
-    "VariantId": "cc-ed_1_iv9q2x7v-013640_013900",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "sheep",
     "Media": "bsl/open/open_sheep.mp4",
     "Poster": "bsl/open/open_sheep.webp",
@@ -14699,34 +12788,6 @@
     "VariantId": "sign-monkey-TohvoWIjC94",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "should",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_004540_004600_should.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_004540_004600_should.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [45.40s–46.00s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-004540_004600",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "shouldn't",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_004645_004720_shouldn_t.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_004645_004720_shouldn_t.webp",
-    "Source": "Bowel Cancer UK — BSL explainer (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-004645_004720",
-    "Clearance": null,
-    "Aliases": [
-      "should not",
-      "shouldnt",
-      "shouldn’t"
-    ]
   },
   {
     "Gloss": "show",
@@ -15019,18 +13080,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "small",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_018375_018475_small.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_018375_018475_small.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [183.75s–184.75s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-018375_018475",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "smile",
     "Media": "bsl/open/open_smile.mp4",
     "Poster": "bsl/open/open_smile.webp",
@@ -15147,30 +13196,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=9FyUOUJcpiA",
     "VariantId": "sign-monkey-9FyUOUJcpiA",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "some",
-    "Media": "bsl/corpus-clips/cc_z6zatdyaxa0_003880_003960_some.mp4",
-    "Poster": "bsl/corpus-clips/cc_z6zatdyaxa0_003880_003960_some.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [38.80s–39.60s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=z6ZaTdyAxa0",
-    "VariantId": "cc-z6ZaTdyAxa0-003880_003960",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "someone",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_000570_000625_someone.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_000570_000625_someone.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [5.70s–6.25s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-000570_000625",
     "Clearance": null,
     "Aliases": []
   },
@@ -15315,18 +13340,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=YrBSIP6BSwQ",
     "VariantId": "sign-monkey-YrBSIP6BSwQ",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "speak",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_011510_011615_speak.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_011510_011615_speak.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [115.10s–116.15s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-011510_011615",
     "Clearance": null,
     "Aliases": []
   },
@@ -15487,18 +13500,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "station",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_002775_002880_station.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_002775_002880_station.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [27.75s–28.80s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-002775_002880",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "stepbrother",
     "Media": "bsl/sign-monkey/sm_misjnwszqr0_043bf8.mp4",
     "Poster": "bsl/sign-monkey/sm_misjnwszqr0_043bf8.webp",
@@ -15631,30 +13632,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "stress",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_010195_010265_stress.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_010195_010265_stress.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [101.95s–102.65s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-010195_010265",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "stressful",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_001090_001205_stressful.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_001090_001205_stressful.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [10.90s–12.05s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-001090_001205",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "strict",
     "Media": "bsl/osf-priming/osfp_strict.mp4",
     "Poster": "bsl/osf-priming/osfp_strict.webp",
@@ -15675,30 +13652,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=_-QVfqSzTyg",
     "VariantId": "sign-monkey-_-QVfqSzTyg",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "strongly agree",
-    "Media": "bsl/corpus-clips/cc_dikpxl4kcqc_002090_002280_strongly_agree.mp4",
-    "Poster": "bsl/corpus-clips/cc_dikpxl4kcqc_002090_002280_strongly_agree.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=DIKpXl4Kcqc",
-    "VariantId": "cc-DIKpXl4Kcqc-002090_002280",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "strongly disagree",
-    "Media": "bsl/corpus-clips/cc_dikpxl4kcqc_001050_001450_strongly_disagree.mp4",
-    "Poster": "bsl/corpus-clips/cc_dikpxl4kcqc_001050_001450_strongly_disagree.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=DIKpXl4Kcqc",
-    "VariantId": "cc-DIKpXl4Kcqc-001050_001450",
     "Clearance": null,
     "Aliases": []
   },
@@ -15907,18 +13860,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "support",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_021100_021215_support.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_021100_021215_support.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-021100_021215",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "surname",
     "Media": "bsl/sign-monkey/sm_j839plxvtgu_9df0d2.mp4",
     "Poster": "bsl/sign-monkey/sm_j839plxvtgu_9df0d2.webp",
@@ -16025,18 +13966,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-switzerland",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "system",
-    "Media": "bsl/corpus-clips/cc_z6zatdyaxa0_007475_007545_system.mp4",
-    "Poster": "bsl/corpus-clips/cc_z6zatdyaxa0_007475_007545_system.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [74.75s–75.45s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=z6ZaTdyAxa0",
-    "VariantId": "cc-z6ZaTdyAxa0-007475_007545",
     "Clearance": null,
     "Aliases": []
   },
@@ -16269,18 +14198,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "test",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_000385_000435_test.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_000385_000435_test.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [3.85s–4.35s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-000385_000435",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "thailand",
     "Media": "bsl/sign-monkey/sm_kgesku7awrk_e4407c.mp4",
     "Poster": "bsl/sign-monkey/sm_kgesku7awrk_e4407c.webp",
@@ -16307,54 +14224,6 @@
     ]
   },
   {
-    "Gloss": "thank you for taking the time to answer this survey",
-    "Media": "bsl/corpus-clips/cc_dnqkoiuhl_4_000350_000620_thank_you_for_taking_the_time_to_answer_this_sur.mp4",
-    "Poster": "bsl/corpus-clips/cc_dnqkoiuhl_4_000350_000620_thank_you_for_taking_the_time_to_answer_this_sur.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [3.50s–6.20s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=dnQKOIuhL_4",
-    "VariantId": "cc-dnQKOIuhL_4-000350_000620",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "thank you for your help with this survey",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_000960_001580_thank_you_for_your_help_with_this_survey.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_000960_001580_thank_you_for_your_help_with_this_survey.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [9.60s–15.80s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-000960_001580",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "thank you presiding officer",
-    "Media": "bsl/corpus-clips/cc_caxlr00u3qq_162850_163020_thank_you_presiding_officer.mp4",
-    "Poster": "bsl/corpus-clips/cc_caxlr00u3qq_162850_163020_thank_you_presiding_officer.webp",
-    "Source": "The Scottish Parliament — First Minister's Questions BSL (10 Sept 2026, CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=caxlR00u3QQ",
-    "VariantId": "cc-caxlR00u3QQ-162850_163020",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "thank you so much for taking part",
-    "Media": "bsl/corpus-clips/cc_ympoglcveaw_008510_008820_thank_you_so_much_for_taking_part.mp4",
-    "Poster": "bsl/corpus-clips/cc_ympoglcveaw_008510_008820_thank_you_so_much_for_taking_part.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [85.10s–88.20s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=yMPOGlCvEAw",
-    "VariantId": "cc-yMPOGlCvEAw-008510_008820",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "thanks for nothing",
     "Media": "bsl/osf-priming/osfp_thanks_for_nothing.mp4",
     "Poster": "bsl/osf-priming/osfp_thanks_for_nothing.webp",
@@ -16363,42 +14232,6 @@
     "Creator": "Gerardo Ortega and Gary Morgan",
     "SourceUrl": "https://osf.io/w7j65/",
     "VariantId": "osf-priming-thanks_for_nothing",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "the disease is treatable and curable",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_004820_005055_the_disease_is_treatable_and_curable.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_004820_005055_the_disease_is_treatable_and_curable.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [48.20s–50.55s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-004820_005055",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "the event is free",
-    "Media": "bsl/corpus-clips/cc_idssnki9we4_001090_001255_the_event_is_free.mp4",
-    "Poster": "bsl/corpus-clips/cc_idssnki9we4_001090_001255_the_event_is_free.webp",
-    "Source": "The Scottish Parliament — The Secret Life of Gaelic and BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=IDSSnki9wE4",
-    "VariantId": "cc-IDSSnki9wE4-001090_001255",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "the parent council should help improve children's attainment",
-    "Media": "bsl/corpus-clips/cc_8adxgeo_xm_000080_000870_the_parent_council_should_help_improve_children_.mp4",
-    "Poster": "bsl/corpus-clips/cc_8adxgeo_xm_000080_000870_the_parent_council_should_help_improve_children_.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=8ADxGEO-_XM",
-    "VariantId": "cc-8ADxGEO-_XM-000080_000870",
     "Clearance": null,
     "Aliases": []
   },
@@ -16483,18 +14316,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=43a43Ot6uK8",
     "VariantId": "sign-monkey-43a43Ot6uK8",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "throbbing",
-    "Media": "bsl/corpus-clips/cc_ed_1_iv9q2x7v_011520_011780_throbbing.mp4",
-    "Poster": "bsl/corpus-clips/cc_ed_1_iv9q2x7v_011520_011780_throbbing.webp",
-    "Source": "University of Edinburgh Open.Ed — licensed BSL recording (trimmed [115.20s–117.80s])",
-    "Licence": "CC-BY",
-    "Creator": "University of Edinburgh Open.Ed",
-    "SourceUrl": "https://media.ed.ac.uk/media/4.+Pain+assessment+questions%3A+British+Sign+Language+for+healthcare/1_iv9q2x7v",
-    "VariantId": "cc-ed_1_iv9q2x7v-011520_011780",
     "Clearance": null,
     "Aliases": []
   },
@@ -16619,30 +14440,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "to apply to vote by proxy",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_000025_000385_to_apply_to_vote_by_proxy.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_000025_000385_to_apply_to_vote_by_proxy.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [0.25s–3.85s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-000025_000385",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "to find out more about accessibility visit our website",
-    "Media": "bsl/corpus-clips/cc_ezkb_55rmmw_004360_004850_to_find_out_more_about_accessibility_visit_our_w.mp4",
-    "Poster": "bsl/corpus-clips/cc_ezkb_55rmmw_004360_004850_to_find_out_more_about_accessibility_visit_our_w.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [43.60s–48.50s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=ezKb_55rMMw",
-    "VariantId": "cc-ezKb_55rMMw-004360_004850",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "toast",
     "Media": "bsl/sign-monkey/sm_xz89vl3kkny_765797.mp4",
     "Poster": "bsl/sign-monkey/sm_xz89vl3kkny_765797.webp",
@@ -16663,18 +14460,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=f3pN0dYLudY",
     "VariantId": "sign-monkey-f3pN0dYLudY",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "together",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_000900_001015_together.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_000900_001015_together.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [9.00s–10.15s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-000900_001015",
     "Clearance": null,
     "Aliases": []
   },
@@ -16763,18 +14548,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "training",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_004915_004985_training.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_004915_004985_training.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [49.15s–49.85s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-004915_004985",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "translate",
     "Media": "bsl/open/open_translate.mp4",
     "Poster": "bsl/open/open_translate.webp",
@@ -16795,18 +14568,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=N_GvpA1se1Y",
     "VariantId": "sign-monkey-N_GvpA1se1Y",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "travel",
-    "Media": "bsl/corpus-clips/cc_fgddmvduxre_006140_006240_travel.mp4",
-    "Poster": "bsl/corpus-clips/cc_fgddmvduxre_006140_006240_travel.webp",
-    "Source": "Coventry City Council — licensed BSL recording (trimmed [61.40s–62.40s])",
-    "Licence": "CC-BY",
-    "Creator": "Coventry City Council",
-    "SourceUrl": "https://www.youtube.com/watch?v=fgddMVDuXrE",
-    "VariantId": "cc-fgddMVDuXrE-006140_006240",
     "Clearance": null,
     "Aliases": []
   },
@@ -16871,18 +14632,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "trust",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_000640_000700_trust.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_000640_000700_trust.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [6.40s–7.00s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-000640_000700",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "try",
     "Media": "bsl/open/open_try.mp4",
     "Poster": "bsl/open/open_try.webp",
@@ -16903,32 +14652,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=F2Re8J2aHqU",
     "VariantId": "sign-monkey-F2Re8J2aHqU",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "tummy",
-    "Media": "bsl/corpus-clips/cc_4xadjgfbp_q_008915_009020_tummy.mp4",
-    "Poster": "bsl/corpus-clips/cc_4xadjgfbp_q_008915_009020_tummy.webp",
-    "Source": "Bowel Cancer UK — licensed BSL recording (trimmed [89.15s–90.20s])",
-    "Licence": "CC-BY",
-    "Creator": "Bowel Cancer UK",
-    "SourceUrl": "https://www.youtube.com/watch?v=4XADJGFbp_Q",
-    "VariantId": "cc-4XADJGFbp_Q-008915_009020",
-    "Clearance": null,
-    "Aliases": [
-      "stomach"
-    ]
-  },
-  {
-    "Gloss": "turn",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_003175_003270_turn.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_003175_003270_turn.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [31.75s–32.70s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-003175_003270",
     "Clearance": null,
     "Aliases": []
   },
@@ -17209,30 +14932,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "use",
-    "Media": "bsl/corpus-clips/cc_6jnrlmy4ut8_001635_001715_use.mp4",
-    "Poster": "bsl/corpus-clips/cc_6jnrlmy4ut8_001635_001715_use.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [16.35s–17.15s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=6jnRLmy4ut8",
-    "VariantId": "cc-6jnRLmy4ut8-001635_001715",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "useful",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_004115_004180_useful.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_004115_004180_useful.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [41.15s–41.80s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-004115_004180",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "vegetable",
     "Media": "bsl/open/open_vegetable.mp4",
     "Poster": "bsl/open/open_vegetable.webp",
@@ -17291,20 +14990,6 @@
     "VariantId": "osf-priming-very_bad",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "very interesting",
-    "Media": "bsl/corpus-clips/cc_ympoglcveaw_004090_004230_very_interesting.mp4",
-    "Poster": "bsl/corpus-clips/cc_ympoglcveaw_004090_004230_very_interesting.webp",
-    "Source": "Blank Canvas Voyage — licensed BSL recording (trimmed [40.90s–42.30s])",
-    "Licence": "CC-BY",
-    "Creator": "Blank Canvas Voyage",
-    "SourceUrl": "https://www.youtube.com/watch?v=yMPOGlCvEAw",
-    "VariantId": "cc-yMPOGlCvEAw-004090_004230",
-    "Clearance": null,
-    "Aliases": [
-      "oh i see very interesting"
-    ]
   },
   {
     "Gloss": "very slim",
@@ -17367,18 +15052,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "visit",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_004860_004930_visit.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_004860_004930_visit.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [48.60s–49.30s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-004860_004930",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "vodka",
     "Media": "bsl/osf/osf_vodka_b.mp4",
     "Poster": "bsl/osf/osf_vodka_b.webp",
@@ -17401,20 +15074,6 @@
     "VariantId": "osf-priming-vomit",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "vote",
-    "Media": "bsl/corpus-clips/cc_ryjr7ie3cn0_000105_000190_vote.mp4",
-    "Poster": "bsl/corpus-clips/cc_ryjr7ie3cn0_000105_000190_vote.webp",
-    "Source": "CS_ERO — licensed BSL recording (trimmed [1.05s–1.90s])",
-    "Licence": "CC-BY",
-    "Creator": "CS_ERO",
-    "SourceUrl": "https://www.youtube.com/watch?v=rYjR7Ie3cN0",
-    "VariantId": "cc-rYjR7Ie3cN0-000105_000190",
-    "Clearance": null,
-    "Aliases": [
-      "voting"
-    ]
   },
   {
     "Gloss": "waistcoat",
@@ -17633,30 +15292,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "we also have a bsl group on facebook",
-    "Media": "bsl/corpus-clips/cc_x4ky3x0m1fu_002225_002615_we_also_have_a_bsl_group_on_facebook.mp4",
-    "Poster": "bsl/corpus-clips/cc_x4ky3x0m1fu_002225_002615_we_also_have_a_bsl_group_on_facebook.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [22.25s–26.15s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=X4Ky3X0M1FU",
-    "VariantId": "cc-X4Ky3X0M1FU-002225_002615",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "we'll have bsl signed tours of the building",
-    "Media": "bsl/corpus-clips/cc_r2_vvgunxra_001210_001680_we_ll_have_bsl_signed_tours_of_the_building.mp4",
-    "Poster": "bsl/corpus-clips/cc_r2_vvgunxra_001210_001680_we_ll_have_bsl_signed_tours_of_the_building.webp",
-    "Source": "The Scottish Parliament — CC-BY studio BSL recording",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=r2_VVgUnXrA",
-    "VariantId": "cc-r2_VVgUnXrA-001210_001680",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "weak",
     "Media": "bsl/sign-monkey/sm_yp-molsma1q_e0f8d1.mp4",
     "Poster": "bsl/sign-monkey/sm_yp-molsma1q_e0f8d1.webp",
@@ -17679,20 +15314,6 @@
     "VariantId": "sign-monkey-Ho-hl-BecV4",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "web",
-    "Media": "bsl/corpus-clips/cc_hdlwtvjas00_004935_005020_web.mp4",
-    "Poster": "bsl/corpus-clips/cc_hdlwtvjas00_004935_005020_web.webp",
-    "Source": "TetraLogical — licensed BSL recording (trimmed [49.35s–50.20s])",
-    "Licence": "CC-BY",
-    "Creator": "TetraLogical",
-    "SourceUrl": "https://www.youtube.com/watch?v=hDlwTvjas00",
-    "VariantId": "cc-hDlwTvjas00-004935_005020",
-    "Clearance": null,
-    "Aliases": [
-      "website"
-    ]
   },
   {
     "Gloss": "webcam",
@@ -17755,18 +15376,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "welcome to the bsl hub",
-    "Media": "bsl/corpus-clips/cc_x4ky3x0m1fu_000065_000285_welcome_to_the_bsl_hub.mp4",
-    "Poster": "bsl/corpus-clips/cc_x4ky3x0m1fu_000065_000285_welcome_to_the_bsl_hub.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [0.65s–2.85s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=X4Ky3X0M1FU",
-    "VariantId": "cc-X4Ky3X0M1FU-000065_000285",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "welfare",
     "Media": "bsl/open/open_welfare.mp4",
     "Poster": "bsl/open/open_welfare.webp",
@@ -17777,20 +15386,6 @@
     "VariantId": "parlour-98623214",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "welsh",
-    "Media": "bsl/corpus-clips/cc_m5lgxhmifb4_000520_000592_welsh.mp4",
-    "Poster": "bsl/corpus-clips/cc_m5lgxhmifb4_000520_000592_welsh.webp",
-    "Source": "Ada C Shorts — Welsh School Years in BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "Ada C Shorts",
-    "SourceUrl": "https://www.youtube.com/watch?v=M5LgXHMIfB4",
-    "VariantId": "cc-M5LgXHMIfB4-000520_000592",
-    "Clearance": null,
-    "Aliases": [
-      "welsh (language)"
-    ]
   },
   {
     "Gloss": "west bromwich",
@@ -17865,20 +15460,6 @@
     "VariantId": "sign-monkey-Rso2W5o2vP4",
     "Clearance": null,
     "Aliases": []
-  },
-  {
-    "Gloss": "where quotes are used these will be anonymous",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_009350_009615_where_quotes_are_used_these_will_be_anonymous.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_009350_009615_where_quotes_are_used_these_will_be_anonymous.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [93.50s–96.15s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-009350_009615",
-    "Clearance": null,
-    "Aliases": [
-      "anonymous"
-    ]
   },
   {
     "Gloss": "which",
@@ -18061,30 +15642,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "within each community",
-    "Media": "bsl/corpus-clips/cc_idssnki9we4_004810_005065_within_each_community.mp4",
-    "Poster": "bsl/corpus-clips/cc_idssnki9we4_004810_005065_within_each_community.webp",
-    "Source": "The Scottish Parliament — The Secret Life of Gaelic and BSL (CC-BY)",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=IDSSnki9wE4",
-    "VariantId": "cc-IDSSnki9wE4-004810_005065",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "without",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_009955_010010_without.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_009955_010010_without.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [99.55s–100.10s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-009955_010010",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "witness",
     "Media": "bsl/osf/osf_witness_a.mp4",
     "Poster": "bsl/osf/osf_witness_a.webp",
@@ -18131,18 +15688,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=wsbAli_nF3Y",
     "VariantId": "sign-monkey-wsbAli_nF3Y",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "workplace",
-    "Media": "bsl/corpus-clips/cc_5ypgybyerlm_005395_005510_workplace.mp4",
-    "Poster": "bsl/corpus-clips/cc_5ypgybyerlm_005395_005510_workplace.webp",
-    "Source": "NHS Near Me — licensed BSL recording (trimmed [53.95s–55.10s])",
-    "Licence": "CC-BY",
-    "Creator": "NHS Near Me",
-    "SourceUrl": "https://www.youtube.com/watch?v=5ypGYByeRlM",
-    "VariantId": "cc-5ypGYByeRlM-005395_005510",
     "Clearance": null,
     "Aliases": []
   },
@@ -18303,42 +15848,6 @@
     "Aliases": []
   },
   {
-    "Gloss": "you can complete the survey more than once",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_001680_002430_you_can_complete_the_survey_more_than_once.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_001680_002430_you_can_complete_the_survey_more_than_once.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [16.80s–24.30s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-001680_002430",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "you have completed this survey",
-    "Media": "bsl/corpus-clips/cc_dnqkoiuhl_4_000075_000340_you_have_completed_this_survey.mp4",
-    "Poster": "bsl/corpus-clips/cc_dnqkoiuhl_4_000075_000340_you_have_completed_this_survey.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [0.75s–3.40s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=dnQKOIuhL_4",
-    "VariantId": "cc-dnQKOIuhL_4-000075_000340",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "you will not be asked to provide any information that would allow you to be personally identified",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_006120_007030_you_will_not_be_asked_to_provide_any_information.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_006120_007030_you_will_not_be_asked_to_provide_any_information.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [61.20s–70.30s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-006120_007030",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
     "Gloss": "young",
     "Media": "bsl/open/open_young.mp4",
     "Poster": "bsl/open/open_young.webp",
@@ -18383,18 +15892,6 @@
     "Creator": "Sign Monkey",
     "SourceUrl": "https://www.youtube.com/watch?v=kV0EYeNqZPI",
     "VariantId": "sign-monkey-kV0EYeNqZPI",
-    "Clearance": null,
-    "Aliases": []
-  },
-  {
-    "Gloss": "your responses will be confidential and stored securely",
-    "Media": "bsl/corpus-clips/cc_wkunj9fe2qu_007100_008220_your_responses_will_be_confidential_and_stored_s.mp4",
-    "Poster": "bsl/corpus-clips/cc_wkunj9fe2qu_007100_008220_your_responses_will_be_confidential_and_stored_s.webp",
-    "Source": "The Scottish Parliament — licensed BSL recording (trimmed [71.00s–82.20s])",
-    "Licence": "CC-BY",
-    "Creator": "The Scottish Parliament",
-    "SourceUrl": "https://www.youtube.com/watch?v=WKUnJ9fE2QU",
-    "VariantId": "cc-WKUnJ9fE2QU-007100_008220",
     "Clearance": null,
     "Aliases": []
   },

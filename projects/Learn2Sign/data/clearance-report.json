@@ -5,18 +5,18 @@
     "open-pack.json",
     "osf-iconicity.json",
     "osf-priming.json",
-    "licensed-signs.json",
-    "bsl-corpus-clips.json"
+    "licensed-signs.json"
   ],
   "excludedCandidateSources": [
     "bsldict-pilot.json",
-    "subsign-gaps.json (unaudited)"
+    "subsign-gaps.json (unaudited)",
+    "bsl-corpus-clips.json (unverified subtitle-timed clips)"
   ],
-  "wordVideos": 1527,
+  "wordVideos": 1325,
   "letters": 26,
   "numbers": 19,
   "licences": {
-    "CC-BY": 854,
+    "CC-BY": 652,
     "CC-BY-4.0": 318,
     "CC-BY-SA-3.0": 26,
     "CC-BY-SA-4.0": 2,
